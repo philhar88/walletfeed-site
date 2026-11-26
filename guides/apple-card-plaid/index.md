@@ -55,7 +55,7 @@ On November 26, 2026, the help pages of these services gave these statements:
 | [Tiller](https://help.tiller.com/en/articles/432693-tiller-supported-financial-institutions-and-accounts) | "The connection to Apple Card is not supported by our data provider." |
 | [EveryDollar](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/360038329931-Bank-Status-Page) | "EveryDollar currently does not support a connection with Apple Card." |
 
-WalletFeed can make a Google Sheets spreadsheet with the Tiller columns, and you connect the spreadsheet to Tiller. Refer to [Send Apple Card transactions to a Tiller spreadsheet](/guides/apple-card-to-tiller/).
+WalletFeed can add your Apple Card transactions to your Tiller spreadsheet. Refer to [Send Apple Card transactions to your Tiller spreadsheet](/guides/apple-card-to-tiller/).
 
 [Budgeting apps that support Apple Card and Apple Cash](/guides/apple-card-budget-apps/) gives the files that these apps can import.
 

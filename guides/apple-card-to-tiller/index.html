@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Apple Card to Tiller: add transactions to your sheet · WalletFeed</title>
-  <meta name="description" content="Tiller cannot connect to Apple Card. WalletFeed makes a Google Sheets spreadsheet with the Tiller columns and adds your Apple Card transactions to it.">
+  <meta name="description" content="Tiller cannot connect to Apple Card. WalletFeed adds your Apple Card, Apple Cash and Savings transactions to your Tiller spreadsheet in Google Sheets.">
   <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="WalletFeed">
   <meta property="og:url" content="https://walletfeed.app/guides/apple-card-to-tiller/">
-  <meta property="og:title" content="Send Apple Card transactions to a Tiller spreadsheet">
-  <meta property="og:description" content="Tiller cannot connect to Apple Card. WalletFeed makes a Google Sheets spreadsheet with the Tiller columns and adds your Apple Card transactions to it.">
+  <meta property="og:title" content="Send Apple Card transactions to your Tiller spreadsheet">
+  <meta property="og:description" content="Tiller cannot connect to Apple Card. WalletFeed adds your Apple Card, Apple Cash and Savings transactions to your Tiller spreadsheet in Google Sheets.">
   <meta property="og:image" content="https://walletfeed.app/assets/icon-512.png?v=20261030">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://walletfeed.app/guides/apple-card-to-tiller/">
@@ -21,7 +21,7 @@
   <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png?v=20261030">
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="stylesheet" href="../../assets/style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Send Apple Card transactions to a Tiller spreadsheet", "description": "Tiller cannot connect to Apple Card. WalletFeed makes a Google Sheets spreadsheet with the Tiller columns and adds your Apple Card transactions to it.", "url": "https://walletfeed.app/guides/apple-card-to-tiller/", "dateModified": "2026-11-26", "datePublished": "2026-11-26", "inLanguage": "en-US", "image": "https://walletfeed.app/assets/icon-512.png?v=20261030", "author": {"@type": "Person", "name": "Phillip Harrison"}, "publisher": {"@type": "Organization", "name": "WalletFeed", "url": "https://walletfeed.app/", "logo": {"@type": "ImageObject", "url": "https://walletfeed.app/assets/icon-512.png?v=20261030"}}, "about": {"@type": "SoftwareApplication", "name": "WalletFeed", "operatingSystem": "iOS 26", "applicationCategory": "FinanceApplication"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Send Apple Card transactions to your Tiller spreadsheet", "description": "Tiller cannot connect to Apple Card. WalletFeed adds your Apple Card, Apple Cash and Savings transactions to your Tiller spreadsheet in Google Sheets.", "url": "https://walletfeed.app/guides/apple-card-to-tiller/", "dateModified": "2026-11-26", "datePublished": "2026-11-26", "inLanguage": "en-US", "image": "https://walletfeed.app/assets/icon-512.png?v=20261030", "author": {"@type": "Person", "name": "Phillip Harrison"}, "publisher": {"@type": "Organization", "name": "WalletFeed", "url": "https://walletfeed.app/", "logo": {"@type": "ImageObject", "url": "https://walletfeed.app/assets/icon-512.png?v=20261030"}}, "about": {"@type": "SoftwareApplication", "name": "WalletFeed", "operatingSystem": "iOS 26", "applicationCategory": "FinanceApplication"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "WalletFeed", "item": "https://walletfeed.app/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://walletfeed.app/guides/"}, {"@type": "ListItem", "position": 3, "name": "Tiller", "item": "https://walletfeed.app/guides/apple-card-to-tiller/"}]}</script>
   <script defer src="../../assets/ad-label.js"></script>
 </head>
@@ -29,8 +29,8 @@
   <header><a href="../../"><img src="../../assets/apple-touch-icon.png?v=20261030" alt="">WalletFeed</a><nav><a href="../../guides/">Guides</a><a href="../../docs/">User Guide</a><a href="../../support/">Support</a></nav></header>
   <main class="document article">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">WalletFeed</a> <span>›</span> <a href="../../guides/">Guides</a> <span>›</span> <span aria-current="page">Tiller</span></nav>
-    <h1>Send Apple Card transactions to a Tiller spreadsheet</h1>
-<p>WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to a Google Sheets spreadsheet that has the Tiller columns. Then you connect the spreadsheet to Tiller, and Tiller adds the transactions from your banks to the same spreadsheet.</p>
+    <h1>Send Apple Card transactions to your Tiller spreadsheet</h1>
+<p>WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to your Tiller spreadsheet in Google Sheets. You select the spreadsheet when you connect your Google Account. Then WalletFeed adds each transaction to the <strong>Transactions</strong> tab, with the transactions from Tiller.</p>
 <p class="get"><a href="https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&amp;ct=site&amp;mt=8">Download WalletFeed on the App Store</a></p>
 <p>Tiller does not connect to Apple Card. The Tiller help page <a href="https://help.tiller.com/en/articles/432693-tiller-supported-financial-institutions-and-accounts">Tiller Supported Financial Institutions and Accounts</a> has this sentence: &quot;The connection to Apple Card is not supported by our data provider.&quot;</p>
 <h2 id="before-you-start">Before you start</h2>
@@ -40,9 +40,9 @@
 <li>WalletFeed on your iPhone, with access to your Apple Card, Apple Cash or Savings account</li>
 <li><a href="/docs/walletfeed-pro/">WalletFeed Pro</a> (a subscription with a 1-week free trial, or a one-time Lifetime purchase)</li>
 <li>A Google Account</li>
-<li>A Tiller subscription that you use with Google Sheets.</li>
+<li>A Tiller spreadsheet in Google Sheets, with its <strong>Transactions</strong> tab.</li>
 </ul>
-<aside class="note"><p><strong>Note:</strong> WalletFeed can open only the spreadsheets that it makes. Thus, it cannot add transactions to a Tiller spreadsheet that you have now. You connect the new spreadsheet to Tiller.</p>
+<aside class="note"><p><strong>Note:</strong> WalletFeed can open only the spreadsheet that you select, and the spreadsheets that it makes. It cannot open your other files in Google Drive.</p>
 </aside>
 <h2 id="your-sign-in-stays-on-your-iphone">Your sign-in stays on your iPhone</h2>
 <ul>
@@ -52,7 +52,7 @@
 <li>Your iPhone sends your Google sign-in only to Google, in each request to Google.</li>
 <li>When you delete the destination, WalletFeed deletes your Google sign-in from your iPhone. You can also remove WalletFeed from your Google Account.</li>
 </ul>
-<h2 id="step-1-add-google-sheets-in-walletfeed">Step 1: Add Google Sheets in WalletFeed</h2>
+<h2 id="step-1-add-tiller-in-walletfeed">Step 1: Add Tiller in WalletFeed</h2>
 <ol>
 <li>
 <p>On your iPhone, open WalletFeed.</p>
@@ -64,19 +64,15 @@
 <p>Tap <strong>+</strong> at the top of the screen.</p>
 </li>
 <li>
-<p>In the search field, type <code>Tiller</code>.</p>
-<p>Result: The list shows <strong>Google Sheets</strong>.</p>
-</li>
-<li>
-<p>Tap <strong>Google Sheets</strong>.</p>
+<p>In <strong>Budgeting</strong>, tap <strong>Tiller</strong>.</p>
 </li>
 <li>
 <p>If WalletFeed shows <strong>WalletFeed Pro</strong>, get <a href="/docs/walletfeed-pro/">WalletFeed Pro</a>.</p>
-<p>Result: WalletFeed shows the <strong>Google Sheets</strong> screen.</p>
+<p>Result: WalletFeed shows the <strong>Tiller</strong> screen.</p>
 </li>
 </ol>
-<h2 id="step-2-connect-your-google-account">Step 2: Connect your Google Account</h2>
-<p>Use the Google Account that you use with Tiller.</p>
+<h2 id="step-2-connect-your-google-account-and-select-the-spreadsheet">Step 2: Connect your Google Account and select the spreadsheet</h2>
+<p>Use the Google Account that has your Tiller spreadsheet.</p>
 <ol>
 <li>
 <p>Tap <strong>Sign In with Google</strong>.</p>
@@ -85,72 +81,29 @@
 <p>On the Google page, get access to your Google Account.</p>
 </li>
 <li>
-<p>Give WalletFeed access to the files that it makes.</p>
-<p>Result: WalletFeed shows <strong>Signed In</strong>.</p>
+<p>Give WalletFeed access to the files that you select.</p>
+</li>
+<li>
+<p>In the list of your spreadsheets, select your Tiller spreadsheet.</p>
+<p>Result: WalletFeed shows <strong>Signed In</strong> and the name of the spreadsheet.</p>
 </li>
 </ol>
-<h2 id="step-3-make-the-spreadsheet-with-the-tiller-columns">Step 3: Make the spreadsheet with the Tiller columns</h2>
+<p>To use a different spreadsheet, tap <strong>Select Another Spreadsheet</strong>.</p>
+<h2 id="step-3-add-the-destination">Step 3: Add the destination</h2>
 <ol>
 <li>
-<p>To give the spreadsheet a different name, type the name in the <strong>Spreadsheet</strong> field.</p>
-</li>
-<li>
-<p>Set <strong>Tiller Columns</strong> to on.</p>
-<p>You can set <strong>Tiller Columns</strong> to on only when you make the spreadsheet.</p>
-</li>
-<li>
 <p>Tap <strong>Add</strong> at the top of the screen.</p>
-<p>Result: WalletFeed makes the spreadsheet in your Google Drive. Then WalletFeed shows the message <strong>Send Transactions to Google Sheets?</strong></p>
+<p>Result: WalletFeed shows a message before it sends data.</p>
 <p>The message shows the data that the spreadsheet will receive, the Wallet accounts and the start date.</p>
 </li>
 <li>
 <p>Tap <strong>Send</strong>.</p>
-<p>Result: WalletFeed starts to add your posted transactions to the <strong>Transactions</strong> tab of the spreadsheet.</p>
+<p>Result: WalletFeed starts to add your posted transactions to the <strong>Transactions</strong> tab.</p>
 </li>
 </ol>
-<p>If you tap <strong>Cancel</strong> in the message, WalletFeed sends no transactions and removes the destination. The spreadsheet stays in your Google Drive. It has only the header row.</p>
-<h2 id="step-4-connect-the-spreadsheet-to-tiller">Step 4: Connect the spreadsheet to Tiller</h2>
-<p>The Tiller help page <a href="https://help.tiller.com/en/articles/3278735-connecting-your-existing-google-sheets-template-to-tiller">Connecting Your Existing Google Sheets template to Tiller</a> gives this procedure. The page has the date September 16, 2026. Do these steps on your computer.</p>
-<ol>
-<li>
-<p>Open the spreadsheet in Google Sheets.</p>
-</li>
-<li>
-<p>Add the tab from the template in the Tiller help page to the spreadsheet.</p>
-</li>
-<li>
-<p>Give the tab the name <code>Tiller.HiddenMetadata</code>.</p>
-</li>
-<li>
-<p>Hide the tab.</p>
-<p>The Tiller help page tells you not to change the data in this tab.</p>
-</li>
-<li>
-<p>Open the settings page of your Tiller account.</p>
-</li>
-<li>
-<p>Set <strong>Advanced Security</strong> to on.</p>
-</li>
-<li>
-<p>In the navigation bar on the left side, click <strong>Create Spreadsheet</strong>.</p>
-</li>
-<li>
-<p>Click <strong>Google Sheets</strong>.</p>
-</li>
-<li>
-<p>Select <strong>Connect an existing Tiller sheet</strong>.</p>
-</li>
-<li>
-<p>In the Google Drive window, select the spreadsheet that WalletFeed made.</p>
-</li>
-<li>
-<p>Select the accounts that you want in the spreadsheet.</p>
-<p>Result: Tiller adds the transactions of these accounts to the spreadsheet.</p>
-</li>
-</ol>
-<p>Tiller can also add a <strong>Balance History</strong> tab and its templates to the spreadsheet. Refer to the Tiller help pages for those procedures.</p>
+<p>If you tap <strong>Cancel</strong> in the message, WalletFeed sends no transactions and removes the destination.</p>
 <h2 id="columns-in-the-spreadsheet">Columns in the spreadsheet</h2>
-<p>The <strong>Transactions</strong> tab has the 14 columns that the Tiller help page <a href="https://help.tiller.com/en/articles/432681-transactions-sheet-columns">Transactions Sheet Columns</a> gives as its primary columns. WalletFeed puts this data in each row:</p>
+<p>The Tiller help page <a href="https://help.tiller.com/en/articles/432681-transactions-sheet-columns">Transactions Sheet Columns</a> gives the columns of the <strong>Transactions</strong> tab. WalletFeed puts this data in each row that it adds:</p>
 <div class="table"><table>
 <thead>
 <tr>
@@ -217,7 +170,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>WalletFeed finds each column by its name in row 1. Thus, you can move a column, and you can add columns. WalletFeed puts no data in a column that is not in this table.</p>
+<p>WalletFeed finds each column by its name in row 1. Thus, the sequence of the columns is not important. WalletFeed puts no data in a column that is not in this table. It does not change the other tabs of the spreadsheet.</p>
 <aside class="note"><p><strong>Caution:</strong> Do not change the name of the <strong>Transaction ID</strong> column, and do not change the text in its cells. WalletFeed uses this column to find the transactions that the spreadsheet has.</p>
 </aside>
 <h2 id="new-and-changed-transactions">New and changed transactions</h2>
@@ -242,7 +195,19 @@
 </ol>
 <p>After you delete the destination, the spreadsheet and its rows stay in your Google Drive.</p>
 <h2 id="if-there-is-a-problem">If there is a problem</h2>
-<p>First, tap <strong>Send Test</strong> on the destination screen. For a spreadsheet with the Tiller columns, <strong>Send Test</strong> reads the <strong>Transactions</strong> tab and adds no row.</p>
+<p>First, tap <strong>Send Test</strong> on the destination screen. For Tiller, <strong>Send Test</strong> reads the <strong>Transactions</strong> tab and adds no row.</p>
+<h3 id="if-walletfeed-shows-has-no-transactions-tab">If WalletFeed shows &quot;has no Transactions tab&quot;</h3>
+<p>The spreadsheet that you selected has no tab with the name <strong>Transactions</strong>.</p>
+<ol>
+<li>Tap <strong>Sign In with Google</strong> again.</li>
+<li>Select the spreadsheet that Tiller fills.</li>
+</ol>
+<h3 id="if-walletfeed-shows-no-spreadsheet-was-selected">If WalletFeed shows &quot;No spreadsheet was selected.&quot;</h3>
+<p>You closed the list of spreadsheets before you selected one.</p>
+<ol>
+<li>Tap <strong>Sign In with Google</strong> again.</li>
+<li>Select your Tiller spreadsheet.</li>
+</ol>
 <h3 id="if-walletfeed-shows-the-transactions-tab-has-no-transaction-id-column-add-it-to-row-1">If WalletFeed shows &quot;The Transactions tab has no Transaction ID column. Add it to row 1.&quot;</h3>
 <p>Row 1 of the <strong>Transactions</strong> tab has no cell with the text <code>Transaction ID</code>.</p>
 <ol>
@@ -257,6 +222,7 @@
 <li>Tap the destination.</li>
 <li>Tap <strong>Sign In Again</strong>.</li>
 <li>Use the Google Account that has the spreadsheet.</li>
+<li>Select the same spreadsheet.</li>
 </ol>
 <h3 id="if-the-spreadsheet-has-the-same-transaction-in-two-rows">If the spreadsheet has the same transaction in two rows</h3>
 <p>The two rows have the same text in <strong>Transaction ID</strong>. Delete one of the rows. The Tiller help pages also give a tool that removes rows with the same <strong>Transaction ID</strong>.</p>

@@ -43,9 +43,9 @@ Read the [privacy policy](https://walletfeed.app/privacy/).
 
 WalletFeed Pro is optional. It sends new and changed transactions from your iPhone to the destinations you add.
 
-- Budgeting apps: BankSync, Lunch Money, PocketSmith, Firefly III, Sure, Toshl Finance, Wallet by BudgetBakers and YNAB. BankSync also offers Sign In with BankSync.
+- Budgeting apps: BankSync, Lunch Money, PocketSmith, Firefly III, Sure, Toshl Finance, Wallet by BudgetBakers, YNAB and Tiller. BankSync also offers Sign In with BankSync.
 - Accounting: QuickBooks Online, as credit card expenses and credits
-- Sheets and databases: Google Sheets, also with Tiller’s columns, Airtable, Notion, Coda, Supabase and Linear
+- Sheets and databases: Google Sheets, Airtable, Notion, Coda, Supabase and Linear
 - Automations: Zapier, Make and signed [webhooks](https://walletfeed.app/docs/webhooks/)
 - Files: One CSV file, or a CSV, OFX, QIF or Quicken CSV file a month, in iCloud Drive or another folder
 - Developers: AWS (Amazon S3, SQS, Kinesis Data Streams, DynamoDB and EventBridge), and GitHub, with Beancount, hledger or CSV files, kept up to date in a private repository

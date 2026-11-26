@@ -53,7 +53,7 @@ On November 26, 2026, the help pages of these apps gave these statements:
 
 The Tiller page gives a procedure for Apple Card. You add a manual account in the Tiller Console. Then you import a CSV file from Wallet.
 
-WalletFeed can make a Google Sheets spreadsheet with the Tiller columns, and you connect the spreadsheet to Tiller. Refer to [Send Apple Card transactions to a Tiller spreadsheet](/guides/apple-card-to-tiller/).
+WalletFeed can add your Apple Card transactions to your Tiller spreadsheet. Refer to [Send Apple Card transactions to your Tiller spreadsheet](/guides/apple-card-to-tiller/).
 
 ## Apps that WalletFeed sends Apple Card to
 

@@ -58,17 +58,13 @@ You must have these items:
 
    **Summary Tabs** is off until you activate it. You can activate it only when you make the spreadsheet.
 
-3. If you use Tiller, set **Tiller Columns** to on. For the full procedure, refer to [Send Apple Card transactions to a Tiller spreadsheet](/guides/apple-card-to-tiller/).
-
-   With **Tiller Columns** on, the spreadsheet has the Tiller columns and no summary tabs. WalletFeed then adds each posted transaction one time and does not change a row.
-
-4. Tap **Add** at the top of the screen.
+3. Tap **Add** at the top of the screen.
 
    Result: WalletFeed makes the spreadsheet in your Google Drive. Then WalletFeed shows the message **Send Transactions to Google Sheets?**
 
    The message shows the data that Google Sheets will receive, the Wallet accounts and the start date.
 
-5. Tap **Send**.
+4. Tap **Send**.
 
    Result: WalletFeed starts to send your transactions to the spreadsheet.
 

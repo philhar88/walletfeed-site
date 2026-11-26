@@ -373,7 +373,7 @@
   "title": "Send Apple Card transactions to Google Sheets",
   "description": "WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to a Google Sheets spreadsheet in your Google Drive.",
   "group": "Sheets and databases",
-  "updated": "2026-11-26"
+  "updated": "2026-11-16"
  },
  {
   "path": "guides/apple-card-to-grok/index.html",
@@ -490,8 +490,8 @@
  {
   "path": "guides/apple-card-to-tiller/index.html",
   "section": "guides",
-  "title": "Send Apple Card transactions to a Tiller spreadsheet",
-  "description": "Tiller cannot connect to Apple Card. WalletFeed makes a Google Sheets spreadsheet with the Tiller columns and adds your Apple Card transactions to it.",
+  "title": "Send Apple Card transactions to your Tiller spreadsheet",
+  "description": "Tiller cannot connect to Apple Card. WalletFeed adds your Apple Card, Apple Cash and Savings transactions to your Tiller spreadsheet in Google Sheets.",
   "group": "Budgeting apps",
   "updated": "2026-11-26"
  },
