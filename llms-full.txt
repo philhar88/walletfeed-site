@@ -7973,7 +7973,7 @@ WalletFeed does not have access to the folder of the destination.
 <!-- https://walletfeed.app/guides/apple-card-to-airtable/ -->
 # Send Apple Card transactions to Airtable
 
-WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to a table in Airtable. You make a personal access token in Airtable. Then you paste the token in WalletFeed.
+WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to a table in Airtable. You connect your Airtable account with **Sign In with Airtable**. As an alternative, you make a personal access token in Airtable and paste the token in WalletFeed.
 
 ## Before you start
 
@@ -7995,9 +7995,11 @@ You must have these items:
 - Your iPhone sends the personal access token only to Airtable, in each request to Airtable.
 - When you delete the destination, WalletFeed deletes the personal access token from your iPhone. You can also delete the token in Airtable.
 
+If you use **Sign In with Airtable**, WalletFeed keeps your sign-in as it keeps a token: in the Keychain on your iPhone, and only for requests to Airtable.
+
 ## Step 1: Make a base in Airtable
 
-A base is an Airtable database. If you have a base for your transactions, go to [Step 2](#step-2-make-a-personal-access-token-in-airtable).
+A base is an Airtable database. If you have a base for your transactions, go to [Connect with Sign In with Airtable](#connect-with-sign-in-with-airtable).
 
 1. On your computer, get access to your [Airtable](https://airtable.com) account.
 2. On **Home**, click **+ Create** at the bottom of the sidebar.
@@ -8026,7 +8028,38 @@ A base is an Airtable database. If you have a base for your transactions, go to 
 
 > **Note:** The new base also has a table with the name **Table 1**. WalletFeed does not change this table.
 
+## Connect with Sign In with Airtable
+
+With **Sign In with Airtable**, a personal access token is not necessary. After this procedure, go to [Step 4](#step-4-look-at-your-transactions-in-airtable).
+
+1. On your iPhone, open WalletFeed.
+2. Tap **Destinations**.
+3. Tap **+** at the top of the screen.
+4. Tap **Airtable**, in **Sheets & Databases**.
+
+   If you do not have WalletFeed Pro, WalletFeed shows the **WalletFeed Pro** screen first.
+5. Tap **Sign In with Airtable**.
+6. On the Airtable page, get access to your Airtable account.
+7. Add the base that WalletFeed can use.
+8. Give WalletFeed access.
+
+   Result: WalletFeed shows **Signed In**. The form then shows **Base** and **Table**.
+9. In **Base**, select your base.
+10. Do not change **Table**.
+
+    **Table** shows **New Table**, and the form shows "Adds a WalletFeed Transactions table to the base."
+11. Tap **Add**.
+
+    The message **Send Transactions to Airtable?** gives the data that Airtable will receive, the accounts and the start date.
+12. Tap **Send**.
+
+WalletFeed can use only the bases that you add on the Airtable page. To use a different Airtable account, tap **Use Another Account**.
+
+If you use a personal access token as an alternative, tap **Use a Token Instead** on the **Airtable** screen. Then do [Step 2](#step-2-make-a-personal-access-token-in-airtable) and [Step 3](#step-3-add-airtable-in-walletfeed).
+
 ## Step 2: Make a personal access token in Airtable
+
+This step and Step 3 are for a personal access token. They are not necessary after **Sign In with Airtable**.
 
 1. On your computer, open [Airtable](https://airtable.com).
 2. On **Home**, click your account picture in the top-right corner.
@@ -8102,21 +8135,22 @@ In the token form and in the token dialog, Airtable shows the text "Only use thi
    ![The Add Destination list with Airtable in the Sheets & Databases group.](https://walletfeed.app/guides/apple-card-to-airtable/walletfeed-add-destination.webp)
 
    If you do not have WalletFeed Pro, WalletFeed shows the **WalletFeed Pro** screen first.
-5. Tap **Personal Access Token**.
+5. Tap **Use a Token Instead**.
+6. Tap **Personal Access Token**.
 
    ![The Airtable screen in WalletFeed with the Personal Access Token field and the steps for Airtable.](https://walletfeed.app/guides/apple-card-to-airtable/walletfeed-setup-airtable.webp)
 
-6. Paste the token.
+7. Paste the token.
 
    The form then shows **Base** and **Table**. **Base** shows the bases that the token can change.
-7. In **Base**, select your base.
-8. Do not change **Table**.
+8. In **Base**, select your base.
+9. Do not change **Table**.
 
    **Table** shows **New Table**, and the form shows "Adds a WalletFeed Transactions table to the base." If the base has a **WalletFeed Transactions** table from a previous destination, **Table** shows that table.
-9. Tap **Add**.
+10. Tap **Add**.
 
    The message **Send Transactions to Airtable?** gives the data that Airtable will receive, the accounts and the start date.
-10. Tap **Send**.
+11. Tap **Send**.
 
     If you tap **Cancel**, WalletFeed sends nothing and removes the destination.
 
