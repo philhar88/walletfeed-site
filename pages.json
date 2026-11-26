@@ -373,7 +373,7 @@
   "title": "Send Apple Card transactions to Google Sheets",
   "description": "WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to a Google Sheets spreadsheet in your Google Drive.",
   "group": "Sheets and databases",
-  "updated": "2026-11-16"
+  "updated": "2026-11-26"
  },
  {
   "path": "guides/apple-card-to-grok/index.html",

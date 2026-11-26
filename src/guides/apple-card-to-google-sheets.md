@@ -6,7 +6,7 @@ description = "WalletFeed sends your Apple Card, Apple Cash and Savings transact
 group = "Sheets and databases"
 order = 10
 related = ["guides/apple-card-to-excel", "guides/apple-card-to-csv", "guides/ask-ai-about-apple-card-spending", "docs/destinations"]
-updated = 2026-11-16
+updated = 2026-11-26
 +++
 
 WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to Google Sheets. After you connect your Google Account, WalletFeed makes a spreadsheet in your Google Drive and updates it when your transactions change.
@@ -78,6 +78,32 @@ You must have these items:
    Result: WalletFeed starts to send your transactions to the spreadsheet.
 
 If you tap **Cancel** in the message, WalletFeed sends no transactions and removes the destination. The spreadsheet stays in your Google Drive. It has only the header row.
+
+## Use a spreadsheet that you have
+
+Most persons use a new spreadsheet. If you have a spreadsheet that you want WalletFeed to use, do this procedure as an alternative to Step 2 and Step 3.
+
+1. On the **Google Sheets** screen, scroll to the last section.
+2. Set **Use an Existing Spreadsheet** to on.
+3. Tap **Sign In with Google**.
+4. On the Google page, get access to your Google Account.
+5. Give WalletFeed access to the files that you select.
+6. In the list of your spreadsheets, select the spreadsheet.
+
+   Result: WalletFeed shows **Signed In** and the name of the spreadsheet.
+
+7. Tap **Add** at the top of the screen.
+8. Tap **Send**.
+
+The result is different for each type of spreadsheet:
+
+| Spreadsheet | Result |
+| --- | --- |
+| A spreadsheet that WalletFeed made (for example, before you got a new iPhone) | WalletFeed continues in the same tab. It does not add a transaction that the tab has. |
+| A Tiller spreadsheet | WalletFeed does not use it here. Refer to [Send Apple Card transactions to your Tiller spreadsheet](/guides/apple-card-to-tiller/). |
+| A different spreadsheet | WalletFeed adds one tab, **Apple Card**, with the columns in [Columns in the spreadsheet](#columns-in-the-spreadsheet). It does not change the other tabs. |
+
+WalletFeed can open only the spreadsheet that you select, and the spreadsheets that it makes. **Summary Tabs** is not available for a spreadsheet that you select.
 
 ## Step 4: Open the spreadsheet
 
