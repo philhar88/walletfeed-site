@@ -373,7 +373,7 @@
   "title": "Send Apple Card transactions to Google Sheets",
   "description": "WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to a Google Sheets spreadsheet in your Google Drive.",
   "group": "Sheets and databases",
-  "updated": "2026-11-16"
+  "updated": "2026-11-26"
  },
  {
   "path": "guides/apple-card-to-grok/index.html",
@@ -486,6 +486,14 @@
   "description": "Send Apple Card transactions from your iPhone to Sure, a self-hosted fork of Maybe Finance. Add a card account in Sure. Then use Sign In with Sure.",
   "group": "Budgeting apps",
   "updated": "2026-11-20"
+ },
+ {
+  "path": "guides/apple-card-to-tiller/index.html",
+  "section": "guides",
+  "title": "Send Apple Card transactions to a Tiller spreadsheet",
+  "description": "Tiller cannot connect to Apple Card. WalletFeed makes a Google Sheets spreadsheet with the Tiller columns and adds your Apple Card transactions to it.",
+  "group": "Budgeting apps",
+  "updated": "2026-11-26"
  },
  {
   "path": "guides/apple-card-to-toshl/index.html",

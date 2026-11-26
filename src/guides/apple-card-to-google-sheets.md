@@ -5,8 +5,8 @@ seo_title = "Apple Card to Google Sheets: send transactions automatically"
 description = "WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to a Google Sheets spreadsheet in your Google Drive."
 group = "Sheets and databases"
 order = 10
-related = ["guides/apple-card-to-excel", "guides/apple-card-to-csv", "guides/ask-ai-about-apple-card-spending", "docs/destinations"]
-updated = 2026-11-16
+related = ["guides/apple-card-to-tiller", "guides/apple-card-to-excel", "guides/apple-card-to-csv", "guides/ask-ai-about-apple-card-spending", "docs/destinations"]
+updated = 2026-11-26
 +++
 
 WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to Google Sheets. After you connect your Google Account, WalletFeed makes a spreadsheet in your Google Drive and updates it when your transactions change.
@@ -67,13 +67,17 @@ You must have these items:
 
    **Summary Tabs** is off until you activate it. You can activate it only when you make the spreadsheet.
 
-3. Tap **Add** at the top of the screen.
+3. If you use Tiller, set **Tiller Columns** to on. For the full procedure, refer to [Send Apple Card transactions to a Tiller spreadsheet](/guides/apple-card-to-tiller/).
+
+   With **Tiller Columns** on, the spreadsheet has the Tiller columns and no summary tabs. WalletFeed then adds each posted transaction one time and does not change a row.
+
+4. Tap **Add** at the top of the screen.
 
    Result: WalletFeed makes the spreadsheet in your Google Drive. Then WalletFeed shows the message **Send Transactions to Google Sheets?**
 
    The message shows the data that Google Sheets will receive, the Wallet accounts and the start date.
 
-4. Tap **Send**.
+5. Tap **Send**.
 
    Result: WalletFeed starts to send your transactions to the spreadsheet.
 

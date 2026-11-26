@@ -5,7 +5,7 @@ seo_title = "Budgeting apps with Apple Card support (2026 list)"
 description = "The budgeting apps that support Apple Card, Apple Cash and Savings on iPhone, from their help pages, and how WalletFeed sends transactions to other apps."
 group = "Budgeting apps"
 order = 5
-related = ["guides/apple-card-plaid", "guides/export-apple-card-transactions", "guides/apple-card-to-ynab", "docs/destinations", "docs/walletfeed-pro", "guides/apple-card-rocket-money", "guides/apple-card-monarch", "guides/apple-card-copilot"]
+related = ["guides/apple-card-to-tiller", "guides/apple-card-plaid", "guides/export-apple-card-transactions", "guides/apple-card-to-ynab", "docs/destinations", "docs/walletfeed-pro", "guides/apple-card-rocket-money", "guides/apple-card-monarch", "guides/apple-card-copilot"]
 updated = 2026-11-26
 +++
 
@@ -52,6 +52,8 @@ On November 26, 2026, the help pages of these apps gave these statements:
 | [EveryDollar](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/360038329931-Bank-Status-Page) | "EveryDollar currently does not support a connection with Apple Card." | [No files](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/360037960692-Importing-Bank-Statements) |
 
 The Tiller page gives a procedure for Apple Card. You add a manual account in the Tiller Console. Then you import a CSV file from Wallet.
+
+WalletFeed can make a Google Sheets spreadsheet with the Tiller columns, and you connect the spreadsheet to Tiller. Refer to [Send Apple Card transactions to a Tiller spreadsheet](/guides/apple-card-to-tiller/).
 
 ## Apps that WalletFeed sends Apple Card to
 

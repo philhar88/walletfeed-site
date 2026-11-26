@@ -5,7 +5,7 @@ seo_title = "Apple Card and Plaid: how to connect, and which apps work"
 description = "Plaid connects to Apple Card only in iPhone apps that added it, such as Rocket Money. This page gives the steps, the apps, and a procedure for other apps."
 group = "Budgeting apps"
 order = 70
-related = ["guides/apple-card-budget-apps", "guides/apple-card-api", "guides/apple-card-to-webhook", "guides/export-apple-card-transactions", "guides/apple-card-to-chatgpt", "docs/background-sync", "guides/apple-card-rocket-money", "guides/apple-card-monarch", "guides/apple-card-copilot"]
+related = ["guides/apple-card-to-tiller", "guides/apple-card-budget-apps", "guides/apple-card-api", "guides/apple-card-to-webhook", "guides/export-apple-card-transactions", "guides/apple-card-to-chatgpt", "docs/background-sync", "guides/apple-card-rocket-money", "guides/apple-card-monarch", "guides/apple-card-copilot"]
 updated = 2026-11-26
 +++
 
@@ -63,6 +63,8 @@ On November 26, 2026, the help pages of these services gave these statements:
 | --- | --- |
 | [Tiller](https://help.tiller.com/en/articles/432693-tiller-supported-financial-institutions-and-accounts) | "The connection to Apple Card is not supported by our data provider." |
 | [EveryDollar](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/360038329931-Bank-Status-Page) | "EveryDollar currently does not support a connection with Apple Card." |
+
+WalletFeed can make a Google Sheets spreadsheet with the Tiller columns, and you connect the spreadsheet to Tiller. Refer to [Send Apple Card transactions to a Tiller spreadsheet](/guides/apple-card-to-tiller/).
 
 [Budgeting apps that support Apple Card and Apple Cash](/guides/apple-card-budget-apps/) gives the files that these apps can import.
 
