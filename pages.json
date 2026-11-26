@@ -331,9 +331,9 @@
   "path": "guides/apple-card-to-excel/index.html",
   "section": "guides",
   "title": "Open Apple Card transactions in Excel",
-  "description": "WalletFeed writes your Apple Card transactions to a CSV file on your iPhone. Excel opens the file on a Mac or a PC.",
+  "description": "WalletFeed writes your Apple Card transactions to an Excel workbook or a CSV file on your iPhone. Excel opens the file on a Mac or a PC.",
   "group": "Sheets and databases",
-  "updated": "2026-11-24"
+  "updated": "2026-11-26"
  },
  {
   "path": "guides/apple-card-to-firefly-iii/index.html",

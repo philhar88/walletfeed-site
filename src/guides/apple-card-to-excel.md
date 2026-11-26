@@ -1,15 +1,17 @@
 +++
 title = "Open Apple Card transactions in Excel"
 nav_title = "Excel"
-seo_title = "Apple Card to Excel: your transactions in a CSV file"
-description = "WalletFeed writes your Apple Card transactions to a CSV file on your iPhone. Excel opens the file on a Mac or a PC."
+seo_title = "Apple Card to Excel: your transactions in a workbook or a CSV file"
+description = "WalletFeed writes your Apple Card transactions to an Excel workbook or a CSV file on your iPhone. Excel opens the file on a Mac or a PC."
 group = "Sheets and databases"
 order = 70
 related = ["guides/apple-card-to-csv", "guides/apple-card-to-google-sheets", "docs/export-csv"]
-updated = 2026-11-24
+updated = 2026-11-26
 +++
 
-WalletFeed writes your Apple Card, Apple Cash and Savings transactions to a CSV file that Excel opens on a Mac or a PC. On your iPhone, you can make a file with [**Export CSV**](/docs/export-csv/), or get [WalletFeed Pro](/docs/walletfeed-pro/) and let WalletFeed update a file in iCloud Drive.
+WalletFeed writes your Apple Card, Apple Cash and Savings transactions to a file that Excel opens on a Mac or a PC. On your iPhone, you can make a CSV file with [**Export CSV**](/docs/export-csv/). With [WalletFeed Pro](/docs/walletfeed-pro/), WalletFeed keeps an Excel workbook or a CSV file in iCloud Drive and updates it.
+
+An Excel workbook has your transactions and three summary sheets: By Month, By Category and By Merchant.
 
 ## Before you start
 
@@ -19,17 +21,17 @@ You must have these items:
 - WalletFeed on your iPhone
 - Excel on a Mac or a PC
 - iCloud Drive on your iPhone and on your computer
-- WalletFeed Pro, for a file that WalletFeed updates.
+- WalletFeed Pro, for a workbook or a file that WalletFeed updates.
 
 You can also use a different folder in the Files app, for example a folder in Dropbox.
 
 WalletFeed is available only in the US. WalletFeed Pro is a subscription with a 1-week free trial, or a one-time Lifetime purchase.
 
-## Step 1: Make a CSV file on your iPhone
+## Step 1: Make a file on your iPhone
 
 Do one of these procedures.
 
-### Make a file one time
+### Make a CSV file one time
 
 WalletFeed Pro is not necessary for **Export CSV**.
 
@@ -57,7 +59,39 @@ WalletFeed Pro is not necessary for **Export CSV**.
 
 > **Note:** In the menu that iOS shows after you tap **Export**, you can also tap a different app to send the file to your computer. WalletFeed keeps no copy of the file. The file goes only to the folder or the app that you select.
 
-### Update a file in iCloud Drive (WalletFeed Pro)
+### Get an Excel workbook for each year (WalletFeed Pro)
+
+With WalletFeed Pro, WalletFeed writes one Excel workbook for each year to a folder that you select. When a transaction in a year changes, WalletFeed writes the workbook for that year again.
+
+1. On your iPhone, open WalletFeed.
+2. Tap **Destinations**.
+3. Tap **+** at the top of the screen.
+4. In the search field, type `Excel`.
+5. Tap **Excel Workbook**.
+
+   If you do not have WalletFeed Pro, WalletFeed shows the WalletFeed Pro screen first. After you start the free trial or get WalletFeed Pro, the **Files** screen opens.
+
+6. Make sure that **Format** is **Excel Workbook**.
+7. Tap **Folder**.
+8. Select a folder in iCloud Drive.
+
+   After you select a folder, you can tap **Add**.
+
+9. To give the workbooks a different name, type the name in **Name**.
+
+   If you do not change the name, the name of the workbook for 2026 is `WalletFeed 2026.xlsx`.
+
+10. Tap **Add**.
+
+    The message **Save Transactions to Files?** opens. The message shows the data that the folder will receive, the accounts and the start date.
+
+11. Tap **Save**.
+
+    Then, WalletFeed writes one workbook for each year that has transactions.
+
+> **Note:** WalletFeed writes the full workbook each time. Your changes to a workbook do not stay. To make charts or add notes, use a different workbook.
+
+### Update a CSV file in iCloud Drive (WalletFeed Pro)
 
 With WalletFeed Pro, WalletFeed writes your transactions to a CSV file in a folder that you select. When your transactions change, WalletFeed updates the file.
 
@@ -105,15 +139,38 @@ With WalletFeed Pro, WalletFeed writes your transactions to a CSV file in a fold
 1. On your Mac or PC, find the file, for example in iCloud Drive.
 2. Open the file in Excel.
 
-   Excel shows one row for each transaction.
+   Excel shows one row for each transaction. In a workbook, the rows are on the **Transactions** sheet.
 
 3. If WalletFeed updates the file, save your changes in a copy that has a different name.
 
-> **Note:** When WalletFeed updates the file, WalletFeed removes the columns that it does not write. WalletFeed also removes the rows that have no WalletFeed ID. With **One File per Month**, WalletFeed writes the file for a month again. As a result, your changes to that file do not stay.
+> **Note:** A CSV file from a CSV File destination starts with a UTF-8 byte order mark. As a result, Excel shows a name such as Zuni Café correctly. A file from **Export CSV** does not have this mark. If Excel shows incorrect characters in a name, refer to [Opening CSV UTF-8 files correctly in Excel](https://support.microsoft.com/en-us/office/opening-csv-utf-8-files-correctly-in-excel-8a935af5-3416-4edd-ba7e-3dfd2bc4a032) on the Microsoft website.
+
+> **Note:** When WalletFeed updates a CSV file, WalletFeed removes the columns that it does not write. WalletFeed also removes the rows that have no WalletFeed ID. With **One File per Month**, WalletFeed writes the file for a month again. As a result, your changes to that file do not stay.
+
+## Sheets in the workbook
+
+An Excel workbook from WalletFeed has four sheets:
+
+| Sheet | Contents |
+| --- | --- |
+| Transactions | One row for each transaction. The newest transaction is first. The first row has filter buttons. |
+| By Month | One row for each month: Spent, Other Credits and the number of transactions. |
+| By Category | One row for each WalletFeed category: Spent and the number of transactions. The largest value is first. |
+| By Merchant | One row for each merchant: Spent and the number of transactions. The largest value is first. |
+
+Each summary sheet has a Total row at the bottom.
+
+Spent is the total of your purchases, fees and interest charges, minus your refunds. Spent does not include payments to the card or transfers. It includes pending transactions. The Spending screen in WalletFeed uses the same rule.
+
+Other Credits is the total of the credits that are not refunds, payments to the card or transfers, for example interest from Savings.
+
+In By Category and By Merchant, the number of transactions includes only the transactions that are in Spent.
+
+The cells in the summary sheets are formulas that use the Transactions sheet. WalletFeed also writes the result of each formula to the workbook. As a result, an app that does not calculate formulas shows the values.
 
 ## Columns in the file
 
-The first row has the names of the columns. Each row after it is one transaction. The file has these columns:
+The first row has the names of the columns. Each row after it is one transaction. A CSV file and the Transactions sheet of a workbook have these columns:
 
 | Column | Value |
 | --- | --- |
@@ -137,11 +194,13 @@ The first row has the names of the columns. Each row after it is one transaction
 
 A file from an earlier version of WalletFeed gets the Exchange Rate column when WalletFeed updates the file. WalletFeed also adds a minus sign to each Foreign Amount of a purchase in that file. A file from One File per Month keeps its columns until WalletFeed writes that month again.
 
-If the first character in a text cell is `=`, `+`, `-` or `@`, WalletFeed puts an apostrophe (`'`) before the text. As a result, Excel reads the cell as text and does not use it as a formula.
+In a CSV file, WalletFeed puts an apostrophe (`'`) before text that starts with `=`, `+`, `-` or `@`. As a result, Excel reads the cell as text and does not use it as a formula.
+
+In a workbook, Date and Posted Date are dates. Amount, MCC, Foreign Amount and Exchange Rate are numbers, and MCC shows four digits. The other columns are text, and WalletFeed adds no apostrophe.
 
 ## Changes to the file
 
-WalletFeed does not update a file from **Export CSV**. While WalletFeed is open, the file of a CSV File destination receives changes in seconds. When WalletFeed is not open, iOS starts WalletFeed approximately 1 hour or less after a change in Wallet. If [Background Sync](/docs/background-sync/) is on in **Settings** › **Sync**, WalletFeed then updates the file.
+WalletFeed does not update a file from **Export CSV**. While WalletFeed is open, the file of a CSV File or Excel Workbook destination receives changes in seconds. When WalletFeed is not open, iOS starts WalletFeed approximately 1 hour or less after a change in Wallet. If [Background Sync](/docs/background-sync/) is on in **Settings** › **Sync**, WalletFeed then updates the file.
 
 If WalletFeed cannot open the folder at that time, the file receives the changes when one of these conditions occurs:
 
@@ -153,9 +212,11 @@ A pending transaction is in the file with the status `pending` or `authorized`. 
 
 With **One File per Month**, WalletFeed writes the file for a month again each time that a transaction in that month changes.
 
+With an Excel Workbook destination, WalletFeed writes the workbook for a year again each time that a transaction in that year changes. A pending transaction is a row on the Transactions sheet. When the transaction posts, the workbook shows the posted transaction.
+
 ## Send previous transactions
 
-A new CSV File destination also receives previous transactions from the start date in **Settings** › **Sync** › **Initial History**. **Initial History** is **All** until you change it. You can select **Today**, **30 Days**, **90 Days**, **1 Year** or **All**.
+A new destination also receives previous transactions from the start date in **Settings** › **Sync** › **Initial History**. **Initial History** is **All** until you change it. You can select **Today**, **30 Days**, **90 Days**, **1 Year** or **All**.
 
 To send previous transactions to a destination after you add it:
 
@@ -165,7 +226,7 @@ To send previous transactions to a destination after you add it:
 4. Tap **Send History**.
 5. Select **30 Days**, **90 Days**, **1 Year** or **All**.
 
-WalletFeed does not make two rows for one transaction. With **One File**, it finds the row that has the WalletFeed ID of the transaction and changes that row. For more information, refer to [Send History](/docs/send-history/).
+WalletFeed does not make two rows for one transaction. With **One File**, it finds the row that has the WalletFeed ID of the transaction and changes that row. With an Excel Workbook destination, it writes the workbook for each year again. For more information, refer to [Send History](/docs/send-history/).
 
 ## Change or remove the destination
 
@@ -174,9 +235,9 @@ To change the destination, tap it in [**Destinations**](/docs/destinations/). Yo
 - To write only some transactions to the file, set **Filter** to on. Then, select accounts in **Accounts** or categories in **Categories**, or type a value in **Minimum**.
 - To use a different folder, tap **Change Folder**. Then, select the folder. WalletFeed writes your transactions from the start date to a file in that folder.
 - To stop the updates to the file but keep the destination, set **Enabled** to off.
-- To change the name of the destination, type a different name in **Name**. The name of the file does not change.
+- To change the name of the destination, type a different name in **Name**. The name of the file or the workbooks does not change.
 
-With **One File**, WalletFeed does not remove the rows that it wrote before you changed the filter. With **One File per Month**, WalletFeed uses the filter each time that it writes the file for a month again. Then, WalletFeed removes the transactions that the filter does not include.
+With **One File**, WalletFeed does not remove the rows that it wrote before you changed the filter. With **One File per Month**, WalletFeed uses the filter each time that it writes the file for a month again. Then, WalletFeed removes the transactions that the filter does not include. An Excel Workbook destination uses the filter each time that it writes the workbook for a year again.
 
 To remove the destination:
 
@@ -184,7 +245,7 @@ To remove the destination:
 2. Tap **Delete**.
 3. In the message, tap **Delete** again.
 
-The file and the transactions that WalletFeed wrote to it stay in the folder.
+The files and the transactions that WalletFeed wrote to them stay in the folder.
 
 ## If there is a problem
 
@@ -205,7 +266,7 @@ WalletFeed cannot open the folder that you selected.
 2. Tap **Change Folder**.
 3. Select the folder again.
 
-WalletFeed writes your transactions to the file again. It does not make two rows for one transaction.
+WalletFeed writes your transactions to the file or the workbooks again. It does not make two rows for one transaction.
 
 ### If the destination shows "The file has no WalletFeed ID column. Rename it, then use Send History › All."
 
@@ -217,6 +278,13 @@ WalletFeed cannot find the rows that it wrote, because the file has no WalletFee
 4. Select **All**.
 
 WalletFeed makes a new file and writes your transactions to it.
+
+### If your changes to a workbook do not stay
+
+WalletFeed writes the full workbook for a year each time that a transaction in that year changes.
+
+1. On your computer, make a new workbook that has a different name.
+2. Put your charts, notes and formulas in the new workbook.
 
 ### If the file on your computer does not show new transactions
 
@@ -233,7 +301,7 @@ WalletFeed did not update the file after the last change in Wallet.
 
 ### If Destinations shows "Sync Requires Pro"
 
-You do not have WalletFeed Pro at this time. WalletFeed keeps the destination, but it does not update the file.
+You do not have WalletFeed Pro at this time. WalletFeed keeps the destination, but it does not update the file or the workbooks.
 
 1. In **Destinations**, tap **Upgrade**.
 2. Start the free trial, or get WalletFeed Pro.
