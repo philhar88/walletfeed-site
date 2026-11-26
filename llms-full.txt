@@ -17800,6 +17800,24 @@ WalletFeed finds each column by its name in row 1. Thus, the sequence of the col
 
 > **Caution:** Do not change the name of the **Transaction ID** column, and do not change the text in its cells. WalletFeed uses this column to find the transactions that the spreadsheet has.
 
+## Balances in the Balance History tab
+
+Tiller gets the balance of each account from the **Balance History** tab, not from the transactions. Thus, WalletFeed also adds rows to this tab. When the balance of a Wallet account changes, WalletFeed adds one row for that account.
+
+| Column | Data from Wallet |
+| --- | --- |
+| **Date** and **Time** | The date and the time (UTC) when WalletFeed added the row. |
+| **Account** | The Wallet account, for example Apple Card. |
+| **Account ID** | `walletfeed:`, then the ID of the Wallet account. The transactions of the account have the same ID. |
+| **Balance ID** | `walletfeed:`, then an ID of the balance. |
+| **Institution** | `Apple` |
+| **Balance** | For Apple Card, the balance that you owe, with no minus sign. For Apple Cash and Savings, the balance of the account. |
+| **Month** and **Week** | The first day of the month and the Sunday of the week. |
+| **Type** | `Credit` for Apple Card. Empty for Apple Cash and Savings. |
+| **Class** | `Liability` for Apple Card. `Asset` for Apple Cash and Savings. |
+
+If the spreadsheet has no **Balance History** tab, WalletFeed adds only the transactions. In some Tiller templates, the tab is hidden. WalletFeed does not change or delete a row in this tab.
+
 ## New and changed transactions
 
 WalletFeed adds a transaction to the spreadsheet only after the charge posts. It adds each transaction one time, below the last row.
