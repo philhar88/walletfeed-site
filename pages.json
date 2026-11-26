@@ -395,9 +395,9 @@
   "path": "guides/apple-card-to-lunch-money/index.html",
   "section": "guides",
   "title": "Send Apple Card transactions to Lunch Money",
-  "description": "WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to Lunch Money. You paste a Lunch Money access token in WalletFeed.",
+  "description": "WalletFeed sends your Apple Card, Apple Cash and Savings transactions and balances from your iPhone to Lunch Money. You paste an access token.",
   "group": "Budgeting apps",
-  "updated": "2026-11-16"
+  "updated": "2026-11-26"
  },
  {
   "path": "guides/apple-card-to-make/index.html",

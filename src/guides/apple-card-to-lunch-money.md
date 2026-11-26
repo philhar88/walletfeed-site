@@ -2,14 +2,14 @@
 title = "Send Apple Card transactions to Lunch Money"
 nav_title = "Lunch Money"
 seo_title = "Apple Card to Lunch Money: send transactions from iPhone"
-description = "WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to Lunch Money. You paste a Lunch Money access token in WalletFeed."
+description = "WalletFeed sends your Apple Card, Apple Cash and Savings transactions and balances from your iPhone to Lunch Money. You paste an access token."
 group = "Budgeting apps"
 order = 10
 related = ["guides/apple-card-to-pocketsmith", "guides/apple-card-to-ynab", "docs/destinations", "docs/send-history", "guides/apple-card-budget-apps"]
-updated = 2026-11-16
+updated = 2026-11-26
 +++
 
-WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to Lunch Money. You make an access token in Lunch Money, then you paste the token in WalletFeed.
+WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to Lunch Money. Each Wallet account goes to a different Lunch Money account, and WalletFeed writes the balance of each account from Wallet. You make an access token in Lunch Money, then you paste the token in WalletFeed.
 
 ## Before you start
 
@@ -48,7 +48,7 @@ You must have these items:
 
 ## Step 2: Make an access token in Lunch Money
 
-A Lunch Money access token gives access to all of the data in one budget. The token is for the budget that is open when you make the token. With the token, WalletFeed gets the list of your Lunch Money accounts and can make an Apple Card account. WalletFeed also adds, changes and deletes the transactions that it sends.
+A Lunch Money access token gives access to all of the data in one budget. The token is for the budget that is open when you make the token. With the token, WalletFeed gets the list of your Lunch Money accounts and can make an account for each Wallet account. WalletFeed also adds, changes and deletes the transactions that it sends, and it writes the balance of each account.
 
 You can delete the token in Lunch Money (refer to [Delete the token in Lunch Money](#delete-the-token-in-lunch-money)). After you delete the token, WalletFeed cannot connect to Lunch Money with it.
 
@@ -128,21 +128,25 @@ To make the token on your iPhone, do these steps:
 3. Touch and hold **Access Token**.
 4. Tap **Paste**.
 
-   Result: WalletFeed connects to Lunch Money with the token. Then WalletFeed shows **Account**.
+   Result: WalletFeed connects to Lunch Money with the token. Then WalletFeed shows a row for each Wallet account.
 
-5. In **Account**, select the Lunch Money account for your transactions.
+5. For each Wallet account, select the Lunch Money account that receives its transactions.
 
-   If your budget has an account with the name Apple Card, WalletFeed selects that account. The list then does not show **New Apple Card Account**.
+   WalletFeed shows one row for each Wallet account that it can read, for example **Apple Card**, **Apple Cash** and **Savings**. Each Wallet account goes to a different Lunch Money account. Thus, the balance of each Lunch Money account agrees with one card or account.
 
-   If your budget has no account with that name, WalletFeed selects **New Apple Card Account**. With **New Apple Card Account**, WalletFeed makes a credit account with the name Apple Card. Its balance is $0.00.
+   At first, each row sends. For each Wallet account, WalletFeed selects the Lunch Money account with the same name, or the item for a new account. If you do not want the data of a Wallet account in Lunch Money, select **Don't Send** for its row.
 
-   The list does not show closed accounts or accounts that cannot have transactions.
+   Each row shows **Don't Send**, an item for a new account, and your Lunch Money accounts that no other row uses. With **Don't Send**, WalletFeed sends no data from that Wallet account. The item for a new account is **New Apple Card Account**, **New Apple Cash Account** or **New Apple Savings Account**.
+
+   For Apple Card, the new account is a credit account. For Apple Cash and Savings, the new account is a cash account. WalletFeed does not show the new account item if an account in the list has that name.
+
+   The list does not show closed accounts or accounts that cannot have transactions. WalletFeed replaces the balance of each Lunch Money account that you select with the balance from Wallet.
 
 6. Tap **Add**.
 
-   Result: WalletFeed shows **Send Transactions to Lunch Money?** The message tells you the data that Lunch Money receives, the Wallet accounts and the start date. If you tap **Cancel**, WalletFeed removes the new destination and does not send transactions.
+   Result: WalletFeed makes the new accounts. Then WalletFeed shows **Send Transactions to Lunch Money?** The message tells you the data that Lunch Money receives, the Wallet accounts and the start date. The message also says "It also receives each account's balance." If you tap **Cancel**, WalletFeed removes the new destination and does not send transactions.
 
-   After **Cancel**, the Lunch Money form stays open. If WalletFeed made the Apple Card account, **Account** shows that account. When you tap **Add** again, WalletFeed does not make a second account.
+   After **Cancel**, the Lunch Money form stays open. If WalletFeed made an account, the row shows that account. When you tap **Add** again, WalletFeed does not make a second account.
 
 7. Tap **Send**.
 
@@ -156,7 +160,7 @@ Lunch Money shows the transactions from WalletFeed on the **TRANSACTIONS** page,
 
 ![The Lunch Money Transactions page with six sample transactions from WalletFeed in the Apple Card account.](web:lunch-money/90-walletfeed-result)
 
-WalletFeed adds each transaction to the Lunch Money account that you selected. This account also receives the transactions from your other Wallet accounts, for example Apple Cash. To select the Wallet accounts, refer to [Send only some transactions](#send-only-some-transactions).
+WalletFeed adds each transaction to the Lunch Money account that you selected for its Wallet account. Lunch Money does not receive data from a Wallet account that has **Don't Send**.
 
 | From Wallet | In Lunch Money |
 | --- | --- |
@@ -179,13 +183,32 @@ After WalletFeed adds a transaction, WalletFeed does not change the payee, categ
 
 If you change the date, the amount or the currency of a transaction in Lunch Money, WalletFeed replaces your change with the data from Wallet. This occurs each time that WalletFeed sends the transaction again. For example, WalletFeed sends a transaction again when the charge posts, or when you use **Send History**.
 
-If WalletFeed makes the Apple Card account, the account starts with a balance of $0.00. When WalletFeed adds, changes or deletes a transaction, the balance of the account does not change. WalletFeed does not know the balance of your card. To change the balance, refer to [If the balance in Lunch Money is not correct](#if-the-balance-in-lunch-money-is-not-correct).
+### Balances
+
+WalletFeed also writes the balance of each Lunch Money account. Lunch Money shows the balance on the **Accounts** page and uses it for your net worth.
+
+| From Wallet | In Lunch Money |
+| --- | --- |
+| For Apple Card, the balance that Wallet shows, with pending charges | The balance of the credit account. Lunch Money counts it as money that you owe. |
+| For Apple Cash and Savings, the balance of the account | The balance of the cash account |
+| The time when Wallet calculated the balance | The date of the balance |
+| The currency of the Wallet account | The currency of the balance |
+
+A new account starts with a balance of $0.00. WalletFeed writes the balance when it sends data for the first time. Then WalletFeed writes the balance each time that the balance changes in Wallet.
+
+When WalletFeed adds, changes or deletes a transaction, the balance of the account does not change. Thus, the balance always comes from Wallet.
+
+If you type a balance in Lunch Money, your balance stays until the balance changes in Wallet. Then WalletFeed replaces it.
+
+A destination that you added before WalletFeed 1.5 has one Lunch Money account for all of its Wallet accounts. WalletFeed does not write the balance of that account. To get the balances, refer to [If the balance in Lunch Money is not correct](#if-the-balance-in-lunch-money-is-not-correct).
 
 Your transactions go from your iPhone directly to Lunch Money. WalletFeed has no account, and no WalletFeed server keeps your transactions or keys. After Lunch Money receives your transactions, the terms of Lunch Money are applicable to them.
 
 ## New and changed transactions
 
 While WalletFeed is open, Lunch Money receives changes in seconds. When WalletFeed is not open, iOS starts WalletFeed approximately 1 hour or less after a change in Wallet. If [Background Sync](/docs/background-sync/) is on in **Settings** › **Sync**, WalletFeed then sends the change.
+
+The balances obey the same times. When the balance of a Wallet account changes, for example after a purchase, WalletFeed writes the new balance in Lunch Money.
 
 Wallet shows a new charge as pending until the charge posts. Lunch Money does not show a pending status for transactions from WalletFeed. Thus, Lunch Money shows a pending charge as a usual transaction. WalletFeed sends the Wallet status in the custom metadata.
 
@@ -216,7 +239,7 @@ For more information, refer to [Send previous transactions](/docs/send-history/)
 
 ## Change or remove the destination
 
-You change the Lunch Money destination on its screen in **Destinations**. For more information about this screen, refer to [Destinations](/docs/destinations/).
+You change the Lunch Money destination on its screen in **Destinations**. The screen shows each Wallet account of the destination with its Lunch Money account. For more information about this screen, refer to [Destinations](/docs/destinations/).
 
 ### Send only some transactions
 
@@ -229,9 +252,10 @@ You change the Lunch Money destination on its screen in **Destinations**. For mo
 | **Include** | WalletFeed sends all transactions, only purchases or only credits. |
 | **Minimum** | WalletFeed sends only transactions of this amount or more. |
 | **Include Pending** | If **Include Pending** is off, WalletFeed sends charges only after they post. |
-| **Accounts** | WalletFeed sends only transactions from the Wallet accounts that you select. |
 | **Categories** | WalletFeed sends only transactions in the categories that you select. |
 | **Exclude** | WalletFeed does not send transactions from the merchants that you type. You must type a comma between two merchants. |
+
+The Lunch Money destination receives only the Wallet accounts that its screen shows, also when **Filter** is off. Thus, **Filter** does not show **Accounts**. A destination that you added before WalletFeed 1.5 shows **Accounts**, and you select the Wallet accounts there. The filter does not change the balances.
 
 If Apple Intelligence is active, you can also type a rule in words:
 
@@ -300,7 +324,7 @@ To make sure that WalletFeed can send transactions to Lunch Money, do these step
 
    Result: If Lunch Money receives the test transaction, WalletFeed shows a green checkmark.
 
-> **Note:** **Send Test** adds a test transaction of $4.20 to the Lunch Money account. The payee of the test transaction is WalletFeed. If you tap **Send Test** again, WalletFeed does not add a second test transaction. You can delete the test transaction in Lunch Money. When you delete a transaction in Lunch Money, Lunch Money changes the balance of the account by the amount of the transaction. The procedure to correct the balance is in [If the balance in Lunch Money is not correct](#if-the-balance-in-lunch-money-is-not-correct).
+> **Note:** **Send Test** adds a test transaction of $4.20 to the first Lunch Money account of the destination. The payee of the test transaction is WalletFeed. If you tap **Send Test** again, WalletFeed does not add a second test transaction. **Send Test** does not send a balance. You can delete the test transaction in Lunch Money. When you delete a transaction in Lunch Money, Lunch Money changes the balance of the account by the amount of the transaction. WalletFeed writes the balance from Wallet again when the balance changes in Wallet.
 
 ### If WalletFeed shows "Token rejected (HTTP 401)"
 
@@ -329,6 +353,8 @@ Lunch Money shows a token only one time.
 ### If WalletFeed shows "The account is gone from Lunch Money"
 
 Lunch Money does not have the account for this destination. For example, a person removed the account in Lunch Money, or the token is for a different budget. The destination and **Replace Token** then show "The account is gone from Lunch Money. Add this destination again."
+
+If the destination has more than one Lunch Money account, the message starts with the name of the account. For example, "Apple Cash is gone from Lunch Money. Add this destination again."
 
 1. Remove the destination (refer to [Remove Lunch Money from WalletFeed](#remove-lunch-money-from-walletfeed)).
 2. Add Lunch Money again (refer to [Step 1](#step-1-open-the-lunch-money-form-in-walletfeed)).
@@ -360,7 +386,21 @@ After your iPhone starts again, WalletFeed cannot send transactions to destinati
 
 ### If the balance in Lunch Money is not correct
 
-WalletFeed does not know the balance of your card, and WalletFeed does not change the balance of the account. Lunch Money changes the balance when you add, change or delete a transaction in Lunch Money. Before version 1.1, WalletFeed also changed the balance when it deleted a transaction.
+WalletFeed writes the balance that Wallet shows. For Apple Card, this balance includes pending charges. WalletFeed writes the balance again when the balance changes in Wallet.
+
+If you changed the balance in Lunch Money, your balance stays until the balance changes in Wallet. After your subsequent purchase or payment, WalletFeed writes the balance from Wallet. WalletFeed also writes the balance of each account again after you use **Send History** (refer to [Send previous transactions](#send-previous-transactions)).
+
+If you added the destination before WalletFeed 1.5, WalletFeed does not write the balance. That destination sends all of its Wallet accounts to one Lunch Money account. To get an account and a balance for each Wallet account, do these steps:
+
+1. Remove the destination (refer to [Remove Lunch Money from WalletFeed](#remove-lunch-money-from-walletfeed)).
+2. Add Lunch Money again (refer to [Step 1](#step-1-open-the-lunch-money-form-in-walletfeed)).
+3. In the row for **Apple Card**, select the Lunch Money account that received your transactions.
+
+   Result: Lunch Money does not receive the Apple Card transactions in that account two times.
+
+The transactions from your other Wallet accounts stay in the first account. If you send those Wallet accounts to new Lunch Money accounts, Lunch Money receives their transactions again. You can delete their transactions from the first account in Lunch Money.
+
+If you keep the destination, you can type the balance in Lunch Money:
 
 1. On a computer, open [Lunch Money](https://my.lunchmoney.app) in a web browser.
 2. Click **SETUP** at the top of the page.
