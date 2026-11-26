@@ -22,11 +22,11 @@ You must have these items:
 - Your iPhone sends the personal access token only to Airtable, in each request to Airtable.
 - When you delete the destination, WalletFeed deletes the personal access token from your iPhone. You can also delete the token in Airtable.
 
-If you use **Sign In with Airtable**, WalletFeed keeps your sign-in as it keeps a token: in the Keychain on your iPhone, and only for requests to Airtable.
+If you use **Sign In with Airtable**, WalletFeed keeps the access from Airtable as it keeps a token. The access stays in the Keychain on your iPhone, and your iPhone sends it only to Airtable.
 
 ## Step 1: Make a base in Airtable
 
-A base is an Airtable database. If you have a base for your transactions, go to [Connect with Sign In with Airtable](#connect-with-sign-in-with-airtable).
+A base is an Airtable database. If you have a base for your transactions, go to [Connect your Airtable account](#connect-your-airtable-account).
 
 1. On your computer, get access to your [Airtable](https://airtable.com) account.
 2. On **Home**, click **+ Create** at the bottom of the sidebar.
@@ -55,7 +55,7 @@ A base is an Airtable database. If you have a base for your transactions, go to 
 
 > **Note:** The new base also has a table with the name **Table 1**. WalletFeed does not change this table.
 
-## Connect with Sign In with Airtable
+## Connect your Airtable account
 
 With **Sign In with Airtable**, a personal access token is not necessary. After this procedure, go to [Step 4](#step-4-look-at-your-transactions-in-airtable).
 
