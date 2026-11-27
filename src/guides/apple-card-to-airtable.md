@@ -76,8 +76,12 @@ With **Sign In with Airtable**, a personal access token is not necessary. After 
    If you do not have WalletFeed Pro, WalletFeed shows the **WalletFeed Pro** screen first.
 5. Tap **Sign In with Airtable**.
 6. On the Airtable page, get access to your Airtable account.
-7. Add the base that WalletFeed can use.
-8. Give WalletFeed access.
+
+   Airtable shows the data that WalletFeed can see and edit, and "Choose what WalletFeed can access:".
+7. To give access to one base only, select **Custom access**. Then tap **Search for a base or workspace**, and select your base.
+
+   **Everything you have access to** gives WalletFeed access to all your bases.
+8. Tap **Grant access**.
 
    Result: WalletFeed shows **Signed In**. The form then shows **Base** and **Table**.
 9. In **Base**, select your base.
@@ -89,7 +93,7 @@ With **Sign In with Airtable**, a personal access token is not necessary. After 
     The message **Send Transactions to Airtable?** gives the data that Airtable will receive, the accounts and the start date.
 12. Tap **Send**.
 
-WalletFeed can use only the bases that you add on the Airtable page. To use a different Airtable account, tap **Use Another Account**.
+WalletFeed can use only the bases that you select on the Airtable page. To use a different Airtable account, tap **Use Another Account**.
 
 If you use a personal access token as an alternative, tap **Use a Token Instead** on the **Airtable** screen. Then do [Step 2](#step-2-make-a-personal-access-token-in-airtable) and [Step 3](#step-3-add-airtable-in-walletfeed).
 
