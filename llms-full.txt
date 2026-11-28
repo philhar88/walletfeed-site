@@ -14559,19 +14559,28 @@ With **Sign In with Notion**, WalletFeed can open only the pages that you select
    Result: Notion shows **Connect with WalletFeed** and the three permissions of WalletFeed: **View pages you select**, **Edit pages you select** and **Create new content within pages you select**.
 
 3. If you have more than one workspace, select the workspace at the top right of the Notion page.
-4. Tap **Select pages**.
+4. Tap **Next**.
+
+   Result: Notion shows **Use a template provided by the developer** and **Select pages to share with WalletFeed**.
+
+5. Select one of the two items:
+
+   - **Use a template provided by the developer**: Notion adds the **WalletFeed Budget Template** page to the Private pages of your workspace. The page has the **WalletFeed Transactions** database, with views by month and by category. WalletFeed can open only this page. Tap **Allow access**, and go to [Step 3](#step-3-select-the-page-and-add-notion). For the views, refer to [Apple Card budget template for Notion](/guides/notion-budget-template/).
+   - **Select pages to share with WalletFeed**: You select a page that you have. Do steps 6 to 9.
+
+6. Tap **Select pages**.
 
    Result: Notion shows "Allow “WalletFeed” to access these pages".
 
-5. Tap **Private**, or the teamspace that has your page.
+7. Tap **Private**, or the teamspace that has your page.
 
    Notion shows only the pages where you have full access.
 
-6. Select the page that gets the database, for example `Budget`.
+8. Select the page that gets the database, for example `Budget`.
 
-   If you do not have a page for WalletFeed, make a page in Notion first. When you select a page, WalletFeed can also open its child pages.
+   When you select a page, WalletFeed can also open its child pages.
 
-7. Tap **Allow access**.
+9. Tap **Allow access**.
 
    Result: The Notion screen in WalletFeed shows **Signed In**. Then WalletFeed shows **Database** and **Page**.
 
@@ -14825,7 +14834,7 @@ To change the destination, tap the Notion destination in **Destinations**. On th
 | Stop for a time | Set **Enabled** to off. To start again, set **Enabled** to on. |
 | Send only some transactions | Set **Filter** to on. Then set **Include**, **Minimum**, **Include Pending**, **Accounts**, **Categories** or **Exclude**. |
 | Use a new token | Tap **Replace Token**. Paste the new token. Tap **Replace**. WalletFeed makes sure that it can read the database with the new token. |
-| Use a new sign-in | Tap **Sign In Again**. On the Notion page, select the page of the database. Tap **Allow access**. |
+| Use a new sign-in | Tap **Sign In Again**. On the Notion page, tap **Next**, then select **Select pages to share with WalletFeed**. Tap **Select pages**, and select the page of the database. Tap **Allow access**. |
 | Make sure that WalletFeed can write to the database | Tap **Send Test**. WalletFeed adds a test row with the merchant "WalletFeed" and the account "Sample Card". |
 | Remove the destination | Tap **Delete**. Tap **Delete** again. The rows that WalletFeed sent stay in Notion. |
 
@@ -14914,15 +14923,17 @@ Notion has a limit on requests, and the connection got to this limit. WalletFeed
 On the Notion page, you did not select a page for WalletFeed. WalletFeed then shows "Notion gave access to no page. Sign in again and choose one."
 
 1. On the Notion screen in WalletFeed, tap **Use Another Workspace**.
-2. Do steps 3 to 7 in [Step 2](#step-2-connect-walletfeed-to-notion).
+2. Do steps 3 to 9 in [Step 2](#step-2-connect-walletfeed-to-notion).
 
 ### If WalletFeed shows "This sign-in can't open the database"
 
-After **Sign In Again**, WalletFeed cannot open the database of the destination with the new sign-in. For example, you did not select the page of the database. WalletFeed keeps the sign-in that it used before, and shows "This sign-in can't open the database. Sign in again and choose its page."
+After **Sign In Again**, WalletFeed cannot open the database of the destination with the new sign-in. For example, you did not select the page of the database, or you selected the template and Notion made a second page. WalletFeed keeps the sign-in that it used before, and shows "This sign-in can't open the database. Sign in again and choose its page."
 
 1. Tap **Sign In Again**.
-2. On the Notion page, select the page that has the **WalletFeed Transactions** database.
-3. Tap **Allow access**.
+2. On the Notion page, tap **Next**.
+3. Select **Select pages to share with WalletFeed**, then tap **Select pages**.
+4. Select the page that has the **WalletFeed Transactions** database.
+5. Tap **Allow access**.
 
 ### If WalletFeed shows "Notion sign-in isn't available right now"
 
@@ -14937,8 +14948,10 @@ Notion rejected the sign-in of the destination. For example, a person removed Wa
 
 1. In **Destinations**, tap the Notion destination.
 2. Tap **Sign In Again**.
-3. On the Notion page, select the page that has the **WalletFeed Transactions** database.
-4. Tap **Allow access**.
+3. On the Notion page, tap **Next**.
+4. Select **Select pages to share with WalletFeed**, then tap **Select pages**.
+5. Select the page that has the **WalletFeed Transactions** database.
+6. Tap **Allow access**.
 
 ### If the destination shows "Authentication failed"
 
@@ -21734,7 +21747,7 @@ Each guide shows how to send Apple Card, Apple Cash and Savings transactions fro
 <!-- https://walletfeed.app/guides/notion-budget-template/ -->
 # Apple Card budget template for Notion
 
-The WalletFeed budget template for Notion shows your Apple Card spending by month and by category. You copy the template page to your Notion workspace. Then WalletFeed sends your transactions to the database on that page.
+The WalletFeed budget template for Notion shows your Apple Card spending by month and by category. When you connect WalletFeed to Notion, Notion adds a copy of the template page to your workspace. Then WalletFeed sends your transactions to the database on that page.
 
 ## Before you start
 
@@ -21747,20 +21760,7 @@ You must have these items:
 
 > **Note:** A Notion workspace on the Free plan with more than one member has a limit of 1,000 blocks. Each row in the database is one block.
 
-## Step 1: Copy the template to your workspace
-
-1. In a web browser, open the [WalletFeed budget template](https://upbeat-judo-c67.notion.site/WalletFeed-Budget-Template-4155382d8124819d92f4f6b263c4f4a3).
-2. At the top right of the page, click the Duplicate icon (two squares).
-3. If Notion shows **Log in to your Notion account**, get access to your Notion account.
-4. If you have more than one workspace, select the workspace for your transactions.
-
-   Result: Notion adds the **WalletFeed Budget Template** page to your workspace. The page has the **WalletFeed Transactions** database.
-
-5. In the database, right-click **Sample: coffee shop**.
-6. Click **Delete**.
-7. Do steps 5 and 6 again for **Sample: grocery store**.
-
-## Step 2: Connect WalletFeed to the page
+## Step 1: Connect WalletFeed to Notion and get the template
 
 1. On your iPhone, open WalletFeed.
 2. Tap **Destinations**.
@@ -21772,20 +21772,19 @@ You must have these items:
 5. Tap **Sign In with Notion**.
 6. If Notion shows **Log in to your Notion account**, get access to your Notion account.
 7. If you have more than one workspace, select the workspace at the top right of the Notion page.
-8. Tap **Select pages**.
-9. Tap **Private**, or the teamspace that has the template page.
-10. Select **WalletFeed Budget Template**.
-11. Tap **Allow access**.
+8. Tap **Next**.
+9. Select **Use a template provided by the developer**.
+10. Tap **Allow access**.
 
-    Result: The Notion screen in WalletFeed shows **Signed In**. Then WalletFeed shows **Database** and **Page**.
+    Result: Notion adds the **WalletFeed Budget Template** page to the Private pages of your workspace. The page has the **WalletFeed Transactions** database, with no rows. WalletFeed can open only this page. The Notion screen in WalletFeed shows **Signed In**. Then WalletFeed shows **Database** and **Page**.
 
 For more information about the sign-in, refer to [Send Apple Card transactions to Notion](/guides/apple-card-to-notion/).
 
-## Step 3: Add the database in WalletFeed
+## Step 2: Add the database in WalletFeed
 
 1. Make sure that **Database** shows **WalletFeed Transactions**.
 
-   WalletFeed selects the **WalletFeed Transactions** database on the page that you selected. If you select **New**, WalletFeed makes a second database.
+   WalletFeed selects the **WalletFeed Transactions** database on the template page. If you select **New**, WalletFeed makes a second database.
 
 2. Tap **Add**.
 3. On the message **Send Transactions to Notion?**, tap **Send**.
@@ -21816,12 +21815,16 @@ You can add properties and views to the database. WalletFeed does not change the
 
 ### If **Database** shows **New**
 
-WalletFeed found no **WalletFeed Transactions** database on the pages that you selected. For example, you selected a different page on the Notion page.
+WalletFeed found no **WalletFeed Transactions** database on the pages that it can open. For example, you selected a different page on the Notion page.
 
 1. On the Notion screen in WalletFeed, tap **Use Another Workspace**.
-2. Tap **Select pages**.
-3. Select **WalletFeed Budget Template**.
-4. Tap **Allow access**.
+2. On the Notion page, tap **Next**.
+3. If the **WalletFeed Budget Template** page is not in your workspace, select **Use a template provided by the developer**, and tap **Allow access**.
+4. If the page is in your workspace, select **Select pages to share with WalletFeed**, and tap **Select pages**. Then select **WalletFeed Budget Template**, and tap **Allow access**.
+
+### Look at the template before you connect
+
+In a web browser, open the [WalletFeed budget template](https://upbeat-judo-c67.notion.site/WalletFeed-Budget-Template-4155382d8124819d92f4f6b263c4f4a3). To add the page to your workspace from the browser, click the Duplicate icon (two squares) at the top right of the page. Then, in step 9 of [Step 1](#step-1-connect-walletfeed-to-notion-and-get-the-template), select **Select pages to share with WalletFeed**, tap **Select pages**, and select **WalletFeed Budget Template**.
 
 [Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
 
