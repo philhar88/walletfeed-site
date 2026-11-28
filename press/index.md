@@ -27,7 +27,7 @@ You don’t need an account, and no WalletFeed server keeps your transactions or
 
 ## What’s new
 
-- 1.5: Tiller, a new destination: WalletFeed adds Apple Card, Apple Cash and Savings transactions and balances to the Google Sheets spreadsheet that Tiller fills. Excel Workbook, a new file format with totals by month, category and merchant. Lunch Money gets an account for each Wallet account, with its balance. Google Sheets can use a spreadsheet you already have. Sign In with Airtable.
+- 1.5, November 2026: Tiller, a new destination: WalletFeed adds Apple Card, Apple Cash and Savings transactions and balances to the Google Sheets spreadsheet that Tiller fills. Excel Workbook, a new file format with totals by month, category and merchant. Lunch Money gets an account for each Wallet account, with its balance. Google Sheets can use a spreadsheet you already have. Sign In with Airtable.
 - 1.4.1, November 2026: The WalletFeed Pro screen shows when a plan is on sale: the usual price and how much is off.
 - 1.4, November 2026: The Tax Pack: a year’s interest, fees, purchases and refunds for each account, free to see, with files to share on Pro Yearly and Lifetime. Subscriptions: every charge that repeats, with its cost each month and each year. A screen for each account, with its balance over a week to a year.
 - 1.3, November 2026: Sign In with GitHub, and GitHub files kept up to date hourly, daily or with each transaction. Sure opens on its own sign-in.
