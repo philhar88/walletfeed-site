@@ -4,6 +4,12 @@ Plaid supports Apple Card only in iPhone apps that added the connection. To conn
 
 If your app cannot connect, WalletFeed can send the transactions. WalletFeed reads your Apple Card, Apple Cash and Savings transactions on your iPhone. Then it sends each new or changed transaction to your app, spreadsheet, server or webhook, also when WalletFeed is not open.
 
+## Select your next step
+
+- **Your app has the connection**, for example Rocket Money, YNAB or Monarch: connect your Apple Card in that app on your iPhone. Refer to [Connect Apple Card to Plaid in an iPhone app](#connect-apple-card-to-plaid-in-an-iphone-app) and [Apps that read your Apple Card from Wallet](#apps-that-read-your-apple-card-from-wallet).
+- **You need the transactions one time**: get a file. Wallet makes a file for each statement, and WalletFeed makes a CSV file of your transactions. These files are free. Refer to [Download Apple Card transactions](/guides/export-apple-card-transactions/).
+- **Your tool does not have the connection**, and you want each new transaction automatically: WalletFeed Pro sends the transactions from your iPhone. Refer to the guide for [Tiller](/guides/apple-card-to-tiller/), [Google Sheets](/guides/apple-card-to-google-sheets/), [QuickBooks Online](/guides/apple-card-to-quickbooks/) or [Lunch Money](/guides/apple-card-to-lunch-money/), or to [All guides](/guides/).
+
 ## Connect Apple Card to Plaid in an iPhone app
 
 You start the connection in an iPhone app that uses Plaid. The app must have the Apple Card connection. For example, on September 22, 2026, the [Rocket Money help center](https://help.rocketmoney.com/en/articles/11504643-important-changes-to-apple-card-integration) gave these steps for the Rocket Money app:
