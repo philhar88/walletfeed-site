@@ -413,7 +413,7 @@
   "title": "Send Apple Card transactions to Notion",
   "description": "WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to a Notion database, with Sign In with Notion or a token.",
   "group": "Sheets and databases",
-  "updated": "2026-11-16"
+  "updated": "2026-11-28"
  },
  {
   "path": "guides/apple-card-to-numbers/index.html",
@@ -605,7 +605,7 @@
   "title": "Apple Card budget template for Notion",
   "description": "A Notion template with a WalletFeed Transactions database and views of your Apple Card spending by month and by category. WalletFeed sends the rows.",
   "group": "Sheets and databases",
-  "updated": "2026-11-11"
+  "updated": "2026-11-28"
  },
  {
   "path": "guides/search-apple-card-transactions/index.html",

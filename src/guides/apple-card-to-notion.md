@@ -6,7 +6,7 @@ description = "WalletFeed sends your Apple Card, Apple Cash and Savings transact
 group = "Sheets and databases"
 order = 30
 related = ["guides/apple-card-to-airtable", "docs/destinations"]
-updated = 2026-11-16
+updated = 2026-11-28
 +++
 
 WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to a database in Notion. You connect WalletFeed with **Sign In with Notion** and select a page. Then WalletFeed makes the database on that page. You can also make a connection in Notion and use its token.
@@ -60,19 +60,28 @@ With **Sign In with Notion**, WalletFeed can open only the pages that you select
    Result: Notion shows **Connect with WalletFeed** and the three permissions of WalletFeed: **View pages you select**, **Edit pages you select** and **Create new content within pages you select**.
 
 3. If you have more than one workspace, select the workspace at the top right of the Notion page.
-4. Tap **Select pages**.
+4. Tap **Next**.
+
+   Result: Notion shows **Use a template provided by the developer** and **Select pages to share with WalletFeed**.
+
+5. Select one of the two items:
+
+   - **Use a template provided by the developer**: Notion adds the **WalletFeed Budget Template** page to the Private pages of your workspace. The page has the **WalletFeed Transactions** database, with views by month and by category. WalletFeed can open only this page. Tap **Allow access**, and go to [Step 3](#step-3-select-the-page-and-add-notion). For the views, refer to [Apple Card budget template for Notion](/guides/notion-budget-template/).
+   - **Select pages to share with WalletFeed**: You select a page that you have. Do steps 6 to 9.
+
+6. Tap **Select pages**.
 
    Result: Notion shows "Allow “WalletFeed” to access these pages".
 
-5. Tap **Private**, or the teamspace that has your page.
+7. Tap **Private**, or the teamspace that has your page.
 
    Notion shows only the pages where you have full access.
 
-6. Select the page that gets the database, for example `Budget`.
+8. Select the page that gets the database, for example `Budget`.
 
-   If you do not have a page for WalletFeed, make a page in Notion first. When you select a page, WalletFeed can also open its child pages.
+   When you select a page, WalletFeed can also open its child pages.
 
-7. Tap **Allow access**.
+9. Tap **Allow access**.
 
    Result: The Notion screen in WalletFeed shows **Signed In**. Then WalletFeed shows **Database** and **Page**.
 
@@ -326,7 +335,7 @@ To change the destination, tap the Notion destination in **Destinations**. On th
 | Stop for a time | Set **Enabled** to off. To start again, set **Enabled** to on. |
 | Send only some transactions | Set **Filter** to on. Then set **Include**, **Minimum**, **Include Pending**, **Accounts**, **Categories** or **Exclude**. |
 | Use a new token | Tap **Replace Token**. Paste the new token. Tap **Replace**. WalletFeed makes sure that it can read the database with the new token. |
-| Use a new sign-in | Tap **Sign In Again**. On the Notion page, select the page of the database. Tap **Allow access**. |
+| Use a new sign-in | Tap **Sign In Again**. On the Notion page, tap **Next**, then select **Select pages to share with WalletFeed**. Tap **Select pages**, and select the page of the database. Tap **Allow access**. |
 | Make sure that WalletFeed can write to the database | Tap **Send Test**. WalletFeed adds a test row with the merchant "WalletFeed" and the account "Sample Card". |
 | Remove the destination | Tap **Delete**. Tap **Delete** again. The rows that WalletFeed sent stay in Notion. |
 
@@ -415,15 +424,17 @@ Notion has a limit on requests, and the connection got to this limit. WalletFeed
 On the Notion page, you did not select a page for WalletFeed. WalletFeed then shows "Notion gave access to no page. Sign in again and choose one."
 
 1. On the Notion screen in WalletFeed, tap **Use Another Workspace**.
-2. Do steps 3 to 7 in [Step 2](#step-2-connect-walletfeed-to-notion).
+2. Do steps 3 to 9 in [Step 2](#step-2-connect-walletfeed-to-notion).
 
 ### If WalletFeed shows "This sign-in can't open the database"
 
-After **Sign In Again**, WalletFeed cannot open the database of the destination with the new sign-in. For example, you did not select the page of the database. WalletFeed keeps the sign-in that it used before, and shows "This sign-in can't open the database. Sign in again and choose its page."
+After **Sign In Again**, WalletFeed cannot open the database of the destination with the new sign-in. For example, you did not select the page of the database, or you selected the template and Notion made a second page. WalletFeed keeps the sign-in that it used before, and shows "This sign-in can't open the database. Sign in again and choose its page."
 
 1. Tap **Sign In Again**.
-2. On the Notion page, select the page that has the **WalletFeed Transactions** database.
-3. Tap **Allow access**.
+2. On the Notion page, tap **Next**.
+3. Select **Select pages to share with WalletFeed**, then tap **Select pages**.
+4. Select the page that has the **WalletFeed Transactions** database.
+5. Tap **Allow access**.
 
 ### If WalletFeed shows "Notion sign-in isn't available right now"
 
@@ -438,8 +449,10 @@ Notion rejected the sign-in of the destination. For example, a person removed Wa
 
 1. In **Destinations**, tap the Notion destination.
 2. Tap **Sign In Again**.
-3. On the Notion page, select the page that has the **WalletFeed Transactions** database.
-4. Tap **Allow access**.
+3. On the Notion page, tap **Next**.
+4. Select **Select pages to share with WalletFeed**, then tap **Select pages**.
+5. Select the page that has the **WalletFeed Transactions** database.
+6. Tap **Allow access**.
 
 ### If the destination shows "Authentication failed"
 
