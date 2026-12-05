@@ -6,7 +6,7 @@ description = "WalletFeed sends your Apple Card, Apple Cash and Savings transact
 group = "Budgeting apps"
 order = 10
 related = ["guides/apple-card-to-pocketsmith", "guides/apple-card-to-ynab", "docs/destinations", "docs/send-history", "guides/apple-card-budget-apps"]
-updated = 2026-11-26
+updated = 2026-12-05
 +++
 
 WalletFeed sends your Apple Card, Apple Cash and Savings transactions from your iPhone to Lunch Money. Each Wallet account goes to a different Lunch Money account, and WalletFeed writes the balance of each account from Wallet. You make an access token in Lunch Money, then you paste the token in WalletFeed.
@@ -178,6 +178,8 @@ Lunch Money shows a purchase with a minus sign, for example -$7.75. It shows a r
 WalletFeed uses the external ID to find the transaction again when the transaction changes. Apps that use the Lunch Money API can read the custom metadata.
 
 If you have a category with the same name as the WalletFeed category, WalletFeed sets it on a new transaction. For example, Dining or Restaurants. Lunch Money also uses your rules on each new transaction. Thus, a rule can set a different category. Lunch Money shows each new transaction as unreviewed.
+
+A payment to your card, or a transfer between your accounts, is not a purchase and is not income. If you have the **Payment, Transfer** category, WalletFeed sets it on each new payment and transfer. Each new Lunch Money budget has this category. Lunch Money does not include the transactions in this category in your income or your spending. WalletFeed also uses a category with the name **Credit Card Payment**, **Transfers** or **Transfer**.
 
 After WalletFeed adds a transaction, WalletFeed does not change the payee, category, notes, tags or review status. When the date, amount, currency or custom metadata changes in Wallet, WalletFeed makes the same change in Lunch Money.
 
