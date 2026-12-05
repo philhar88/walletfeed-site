@@ -4,7 +4,7 @@ nav_title = "Destinations"
 description = "WalletFeed sends your Apple Card transactions from your iPhone to an app, a spreadsheet or a file. You can add, change, stop and remove destinations."
 order = 120
 related = ["docs/choose-what-to-send", "docs/send-history", "guides/apple-card-to-google-sheets", "guides/apple-card-budget-apps", "guides/apple-card-plaid"]
-updated = 2026-11-19
+updated = 2026-12-05
 +++
 
 A destination is an app, a spreadsheet, a file or a server that receives your Apple Card, Apple Cash and Savings transactions from WalletFeed. After you add a destination, WalletFeed sends new transactions and changes to transactions from your iPhone to the destination.
@@ -121,6 +121,7 @@ The destination screen has these rows, from top to bottom:
 | **Filter** | The filter selects the transactions that the destination receives. Refer to [Choose what a destination receives](/docs/choose-what-to-send/). |
 | **Send History** | WalletFeed sends previous transactions to the destination. Refer to [Send History](/docs/send-history/). |
 | **Send Test** | WalletFeed sends a test transaction to the destination. |
+| **Share This Setup** | WalletFeed opens the share sheet with one sentence and a link to the guide of the destination. The sentence and the link have none of your data. |
 | **Delete** | WalletFeed removes the destination. |
 | **User Guide** | Opens the guide for the destination type on walletfeed.app. |
 
