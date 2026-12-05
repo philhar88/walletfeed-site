@@ -114,7 +114,7 @@ The destination screen has these rows, from top to bottom:
 | **Filter** | The filter selects the transactions that the destination receives. Refer to [Choose what a destination receives](/docs/choose-what-to-send/). |
 | **Send History** | WalletFeed sends previous transactions to the destination. Refer to [Send History](/docs/send-history/). |
 | **Send Test** | WalletFeed sends a test transaction to the destination. |
-| **Share This Setup** | WalletFeed opens the share sheet with one sentence and a link to the guide of the destination. The sentence and the link have none of your data. |
+| **Share This Setup** | You can send a sentence and the address of the guide for the destination to a person. They have none of your data. |
 | **Delete** | WalletFeed removes the destination. |
 | **User Guide** | Opens the guide for the destination type on walletfeed.app. |
 
