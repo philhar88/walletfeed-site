@@ -210,10 +210,10 @@
  {
   "path": "guides/apple-card-plaid/index.html",
   "section": "guides",
-  "title": "Does Plaid support Apple Card? How to connect, and the apps that connect",
-  "description": "Plaid connects to Apple Card only in iPhone apps that added it, such as Rocket Money. This page gives the steps, the apps, and a procedure for other apps.",
+  "title": "Does Plaid support Apple Card? The apps that connect, and what to do for the rest",
+  "description": "For most apps, there is no Plaid connection to Apple Card. See the iPhone apps that do connect, and how to get your transactions into every other app.",
   "group": "Budgeting apps",
-  "updated": "2026-11-26"
+  "updated": "2026-12-05"
  },
  {
   "path": "guides/apple-card-rocket-money/index.html",
