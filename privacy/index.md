@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last updated November 24, 2026
+Last updated December 5, 2026
 
 WalletFeed needs no account, and no WalletFeed server keeps your transactions or keys. It reads your transactions from Wallet on your iPhone, holds them in memory only while it uses them, and doesn't keep a copy.
 
@@ -68,6 +68,8 @@ When you ask Siri to show your spending, search WalletFeed or ask WalletFeed a q
 ## Analytics and tracking
 
 WalletFeed has no analytics, advertising or third-party SDKs, and doesn't track you across apps or websites. If you share analytics with app developers in iOS Settings, Apple may share crash reports with the developer.
+
+If an ad led you to WalletFeed, Apple tells that ad's network that someone installed the app, and whether a free trial or a purchase followed. Apple doesn't say who you are or which iPhone you use. WalletFeed tells Apple only that step, and nothing about your transactions.
 
 Sign In with BankSync goes through WalletFeed's referral link, so WalletFeed may earn a commission if you then pay for a BankSync plan.
 

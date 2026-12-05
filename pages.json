@@ -149,7 +149,7 @@
   "title": "Troubleshooting",
   "description": "The steps on this page correct problems with WalletFeed, for example missing cards, \"Authentication failed\", \"Sync Stopped\" and copies of transactions.",
   "group": null,
-  "updated": "2026-11-24"
+  "updated": "2026-12-05"
  },
  {
   "path": "docs/wallet-accounts/index.html",

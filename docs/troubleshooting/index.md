@@ -124,6 +124,20 @@ You do not have WalletFeed Pro at this time. WalletFeed sends transactions to de
 
 For the plans, refer to [WalletFeed Pro](/docs/walletfeed-pro/).
 
+### If WalletFeed Pro is not there after you used a TestFlight build
+
+A TestFlight build uses the test store of Apple. A purchase in a TestFlight build is a test. Apple does not charge you, and a subscription from the test store stops after some days. A TestFlight build cannot find a purchase from the App Store, and the App Store version cannot find a purchase from a TestFlight build. In a TestFlight build, the **WalletFeed Pro** screen shows "In this test build, purchases are free. Real ones need the App Store version."
+
+1. Open [WalletFeed on the App Store](https://apps.apple.com/app/id6827429675).
+2. Tap **Update**.
+
+   If the App Store shows only **Open**, open the TestFlight app, tap **WalletFeed**, and tap **Stop Testing**. Then install WalletFeed from the App Store.
+
+3. Open WalletFeed.
+4. If WalletFeed shows the **WalletFeed Pro** screen, tap **Restore Purchases** below the plans.
+
+Your destinations and settings stay.
+
 ### If a destination shows "Off"
 
 On the destination screen, **Enabled** is off. Thus, WalletFeed does not send transactions to the destination.
