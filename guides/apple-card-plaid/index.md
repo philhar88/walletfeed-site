@@ -1,8 +1,10 @@
 # Does Plaid support Apple Card? The apps that connect, and what to do for the rest
 
-For most apps, there is no Plaid connection to Apple Card. Plaid can't connect to Apple Card with your login, the way it connects to a bank. So no website, desktop app or Android app can connect your Apple Card to Plaid. A few iPhone apps, such as Rocket Money, YNAB and Monarch, read Apple Card on the iPhone itself.
+Plaid can't connect to Apple Card, Apple Cash or Savings the way it connects to a bank. Apple gives apps these transactions only through FinanceKit, on your iPhone.
 
-For every other app, WalletFeed can send the transactions. WalletFeed is an iPhone app that reads your Apple Card, Apple Cash and Savings transactions. It sends each new or changed transaction to your budgeting app, spreadsheet or server automatically, so it works as if there were a connection. WalletFeed doesn't use Plaid.
+WalletFeed uses FinanceKit to send your transactions straight to your budgeting app or spreadsheet, automatically, the way a Plaid connection does. WalletFeed doesn't use Plaid.
+
+A few iPhone apps, such as Rocket Money, YNAB and Monarch, built their own connection with FinanceKit. If you use one of them, you don't need WalletFeed.
 
 ## Apps that connect to Apple Card on iPhone
 
