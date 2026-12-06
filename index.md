@@ -2,7 +2,7 @@
 
 Export your Apple Card transactions, as they happen
 
-Every Apple Card, Apple Cash and Savings transaction, sent straight from your iPhone to your spreadsheet, budgeting app or files. Automatically. No account to create. And your transactions never touch our servers.
+Set it up once. From then on, every Apple Card, Apple Cash and Savings transaction goes straight from your iPhone to your spreadsheet, budgeting app or files, even when the app is closed. No account to create. And your transactions never touch our servers.
 
 [Download on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
 
