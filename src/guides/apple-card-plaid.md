@@ -2,16 +2,11 @@
 title = "Does Plaid support Apple Card? The apps that connect, and what to do for the rest"
 nav_title = "Apps that use Plaid"
 seo_title = "Apple Card and Plaid: which apps connect, and what to do"
-description = "For most apps, there is no Plaid connection to Apple Card. See the iPhone apps that do connect, and how to get your transactions into every other app."
-group = "Budgeting apps"
-order = 70
-related = ["guides/apple-card-budget-apps", "guides/export-apple-card-transactions", "guides/apple-card-to-tiller", "guides/apple-card-to-google-sheets", "guides/apple-card-api", "guides/apple-card-to-chatgpt", "guides/apple-card-rocket-money", "guides/apple-card-monarch", "guides/apple-card-copilot", "docs/walletfeed-pro"]
-updated = 2026-12-05
-+++
+description = "Plaid can't connect to Apple Card the way it connects to a bank. Apple shares the transactions only through FinanceKit. See which apps connect, and how WalletFeed sends them to the rest."
 
-For most apps, there is no Plaid connection to Apple Card. Plaid can't connect to Apple Card with your login, the way it connects to a bank. So no website, desktop app or Android app can connect your Apple Card to Plaid. A few iPhone apps, such as Rocket Money, YNAB and Monarch, read Apple Card on the iPhone itself.
+WalletFeed uses FinanceKit to send your transactions straight to your budgeting app or spreadsheet, automatically, the way a Plaid connection does. WalletFeed doesn't use Plaid.
 
-For every other app, WalletFeed can send the transactions. WalletFeed is an iPhone app that reads your Apple Card, Apple Cash and Savings transactions. It sends each new or changed transaction to your budgeting app, spreadsheet or server automatically, so it works as if there were a connection. WalletFeed doesn't use Plaid.
+A few iPhone apps, such as Rocket Money, YNAB and Monarch, built their own connection with FinanceKit. If you use one of them, you don't need WalletFeed.
 
 ## Apps that connect to Apple Card on iPhone
 
