@@ -2,7 +2,14 @@
 title = "Does Plaid support Apple Card? The apps that connect, and what to do for the rest"
 nav_title = "Apps that use Plaid"
 seo_title = "Apple Card and Plaid: which apps connect, and what to do"
-description = "Plaid can't connect to Apple Card the way it connects to a bank. Apple shares the transactions only through FinanceKit. See which apps connect, and how WalletFeed sends them to the rest."
+description = "Plaid can't connect to Apple Card as it does to a bank. Apple shares transactions only through FinanceKit. See which apps connect, and what to do for the rest."
+group = "Budgeting apps"
+order = 70
+related = ["guides/apple-card-budget-apps", "guides/export-apple-card-transactions", "guides/apple-card-to-tiller", "guides/apple-card-to-google-sheets", "guides/apple-card-api", "guides/apple-card-to-chatgpt", "guides/apple-card-rocket-money", "guides/apple-card-monarch", "guides/apple-card-copilot", "docs/walletfeed-pro"]
+updated = 2026-12-06
++++
+
+Plaid can't connect to Apple Card, Apple Cash or Savings the way it connects to a bank. Apple gives apps these transactions only through FinanceKit, on your iPhone.
 
 WalletFeed uses FinanceKit to send your transactions straight to your budgeting app or spreadsheet, automatically, the way a Plaid connection does. WalletFeed doesn't use Plaid.
 
