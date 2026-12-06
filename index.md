@@ -2,7 +2,7 @@
 
 Export your Apple Card transactions, as they happen
 
-WalletFeed sends each Apple Card, Apple Cash and Savings transaction from your iPhone to the files, spreadsheets and budgeting apps you choose. It needs no account, and no WalletFeed server keeps your transactions. They go only where you send them.
+Every Apple Card, Apple Cash and Savings transaction, sent straight from your iPhone to your spreadsheet, budgeting app or files. Automatically. No account to create. And your transactions never touch our servers.
 
 [Download on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
 
