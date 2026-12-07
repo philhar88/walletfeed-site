@@ -454,13 +454,14 @@ You don’t need an account, and no WalletFeed server keeps your transactions or
 | Destinations | With WalletFeed Pro: YNAB, Lunch Money, Tiller, PocketSmith, Firefly III, Sure, Toshl Finance, Wallet by BudgetBakers, BankSync, QuickBooks Online, Google Sheets, Airtable, Notion, Coda, Supabase, Linear, Zapier, Make, signed webhooks, GitHub, AWS, and CSV, Excel, OFX, QIF or Quicken CSV files |
 | Privacy | No account, analytics, advertising or third-party code. The App Store privacy label is Data Not Collected. |
 | Free features | Spending by day, category and merchant; Ask Spending, Monthly Summary and Search with Apple Intelligence; Accounts, with each balance over time; Subscriptions and Recurring Charges, with alerts; the Tax Pack’s totals; a Home Screen and Lock Screen widget; CSV export; Siri and Shortcuts |
-| Latest version | 1.5. It adds Tiller, Excel workbooks, a Lunch Money account for each Wallet account, and Sign In with Airtable. |
+| Latest version | 1.6. It adds Share This Setup, and Lunch Money now files card payments as transfers. 1.5 added Tiller, Excel workbooks and Sign In with Airtable. |
 | First released | November 2026 |
 | Developer | Phillip Harrison |
 | Contact | [support@walletfeed.app](mailto:support@walletfeed.app?subject=Press) |
 
 ## What’s new
 
+- 1.6, December 2026: Share This Setup: from a destination’s screen, send someone its guide, with nothing of yours in it. Lunch Money: a payment to your card or a transfer takes your Payment, Transfer category, so it doesn’t count as income. Settings has Rate WalletFeed, and a TestFlight build says that its purchases are tests.
 - 1.5, November 2026: Tiller, a new destination: WalletFeed adds Apple Card, Apple Cash and Savings transactions and balances to the Google Sheets spreadsheet that Tiller fills. Excel Workbook, a new file format with totals by month, category and merchant. Lunch Money gets an account for each Wallet account, with its balance. Google Sheets can use a spreadsheet you already have. Sign In with Airtable.
 - 1.4.1, November 2026: The WalletFeed Pro screen shows when a plan is on sale: the usual price and how much is off.
 - 1.4, November 2026: The Tax Pack: a year’s interest, fees, purchases and refunds for each account, free to see, with files to share on Pro Yearly and Lifetime. Subscriptions: every charge that repeats, with its cost each month and each year. A screen for each account, with its balance over a week to a year.
