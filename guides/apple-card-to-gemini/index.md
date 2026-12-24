@@ -172,4 +172,4 @@ Yes, when WalletFeed updates the spreadsheet. When WalletFeed is not open, iOS d
 
 > **Note:** Gemini is a trademark of its owner. WalletFeed has no affiliation with Google, and Google does not endorse WalletFeed.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-gemini?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)

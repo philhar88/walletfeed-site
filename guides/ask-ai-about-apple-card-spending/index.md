@@ -164,4 +164,4 @@ No. A chatbot can make mistakes. Do a check of important totals in the spreadshe
 
 > **Note:** ChatGPT, Claude, Gemini and Grok are trademarks of their owners. WalletFeed has no affiliation with these companies, and they do not endorse WalletFeed.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-ask-ai-about-apple-card-spending?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)

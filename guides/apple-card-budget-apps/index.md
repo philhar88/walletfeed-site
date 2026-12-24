@@ -83,4 +83,4 @@ Wallet shows a summary of your Apple Card transactions for a week, a month or a 
 2. If the app cannot connect, find the file formats that the app can import.
 3. If the app can import a CSV, OFX or QIF file, add that file as a destination in WalletFeed.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-budget-apps)

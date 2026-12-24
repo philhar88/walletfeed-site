@@ -100,4 +100,4 @@ When you copied the tab, your WalletFeed spreadsheet had no tab with the name **
 4. Give the tab with your transactions the name **Transactions** again.
 5. Do the steps in [Step 2](#step-2-copy-the-tabs-to-your-walletfeed-spreadsheet) again.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-google-sheets-budget-template?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)

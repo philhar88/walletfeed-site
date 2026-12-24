@@ -331,4 +331,4 @@ A BankSync transactions table has 24 columns, and WalletFeed puts data in 12 of 
 
 The **Sign In with BankSync** button uses WalletFeed's referral URL. If you then buy a BankSync plan, WalletFeed can earn a commission.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=e1594366-16b9-4c51-a99b-5d162e76c192)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-banksync?ppid=e1594366-16b9-4c51-a99b-5d162e76c192)

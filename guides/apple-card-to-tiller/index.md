@@ -177,4 +177,4 @@ The two rows have the same text in **Transaction ID**. Delete one of the rows. T
 
 WalletFeed adds a charge only after it posts. Wallet shows the status of each charge.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-tiller)

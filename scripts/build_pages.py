@@ -93,9 +93,10 @@ GUIDE_PAGES = {
 
 
 def app_store_url(page) -> str:
-    """The App Store link for a guide: the campaign link, plus the closest custom product page."""
+    """The App Store link for a guide: walletfeed.app/go/guide-<folder>, which logs the click and redirects to the
+    campaign link, plus the closest custom product page."""
     folder = GUIDE_PAGES.get(page.slug)
-    return APP_STORE + (f"&ppid={PRODUCT_PAGES[folder]}" if folder else "")
+    return f"{SITE}go/guide-{page.slug}" + (f"?ppid={PRODUCT_PAGES[folder]}" if folder else "")
 APP_REPO = Path(os.environ.get("WALLETFEED_REPO", Path.home() / "walletfeed"))
 
 

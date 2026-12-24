@@ -155,4 +155,4 @@ Your plan does not include the files. The totals on the screen and **Export CSV*
 
 For the plans, refer to [Plans that include the files](/docs/tax-pack/#plans-that-include-the-files).
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-year-end-summary)

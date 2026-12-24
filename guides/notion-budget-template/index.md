@@ -79,4 +79,4 @@ WalletFeed found no **WalletFeed Transactions** database on the pages that it ca
 
 In a web browser, open the [WalletFeed budget template](https://upbeat-judo-c67.notion.site/WalletFeed-Budget-Template-4155382d8124819d92f4f6b263c4f4a3). To add the page to your workspace from the browser, click the Duplicate icon (two squares) at the top right of the page. Then, in step 9 of [Step 1](#step-1-connect-walletfeed-to-notion-and-get-the-template), select **Select pages to share with WalletFeed**, tap **Select pages**, and select **WalletFeed Budget Template**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-notion-budget-template?ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
