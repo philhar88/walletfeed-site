@@ -6210,7 +6210,7 @@ SQS, Kinesis Data Streams and EventBridge can receive the same event again. This
 1. In the software that reads the events, identify each transaction by its `id`.
 2. If an event has the same `event` and `status` as the last event for that `id`, discard the new event.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=67f05d46-993f-4df0-bf41-381c261854dd)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-api?ppid=67f05d46-993f-4df0-bf41-381c261854dd)
 
 <!-- https://walletfeed.app/guides/apple-card-budget-apps/ -->
 # Budgeting apps that support Apple Card and Apple Cash
@@ -6298,7 +6298,7 @@ Wallet shows a summary of your Apple Card transactions for a week, a month or a 
 2. If the app cannot connect, find the file formats that the app can import.
 3. If the app can import a CSV, OFX or QIF file, add that file as a destination in WalletFeed.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-budget-apps)
 
 <!-- https://walletfeed.app/guides/apple-card-copilot/ -->
 # Add Apple Card to Copilot Money
@@ -6408,7 +6408,7 @@ WalletFeed is a different app for iPhone. It reads your Apple Card, Apple Cash a
 
 WalletFeed is available only in the US, for an iPhone with iOS 26 or a newer version. WalletFeed has no account, and no WalletFeed server keeps your transactions.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-copilot)
 
 <!-- https://walletfeed.app/guides/apple-card-monarch/ -->
 # Connect Apple Card to Monarch
@@ -6609,7 +6609,7 @@ Do not select **Use transaction IDs to match transactions** for a WalletFeed fil
 
 WalletFeed is available only in the US, for an iPhone with iOS 26 or a newer version. WalletFeed has no account, and no WalletFeed server keeps your transactions.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-monarch)
 
 <!-- https://walletfeed.app/guides/apple-card-plaid/ -->
 # Does Plaid support Apple Card? The apps that connect, and what to do for the rest
@@ -6689,7 +6689,7 @@ Plaid's developer documents list only Apple Card as an institution. The [table o
 
 Update your iPhone to iOS 17.4 or newer, update the app, and search for Apple Card again in the iPhone app. A participant in Apple Card Family can't connect. If the app still can't find Apple Card, see the app's help pages.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=67f05d46-993f-4df0-bf41-381c261854dd)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-plaid?ppid=67f05d46-993f-4df0-bf41-381c261854dd)
 
 <!-- https://walletfeed.app/guides/apple-card-rocket-money/ -->
 # Link Apple Card to Rocket Money
@@ -6797,7 +6797,7 @@ WalletFeed is a different app for iPhone. It reads your Apple Card, Apple Cash a
 
 WalletFeed is available only in the US, for an iPhone with iOS 26 or a newer version. WalletFeed has no account, and no WalletFeed server keeps your transactions.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-rocket-money)
 
 <!-- https://walletfeed.app/guides/apple-card-shortcuts/ -->
 # Apple Pay automation: run a shortcut after each Apple Card purchase
@@ -7065,7 +7065,7 @@ WalletFeed cannot send to one or more destinations.
 4. Tap the destination.
 5. Do the steps for this cause in [Troubleshooting](/docs/troubleshooting/) or in the guide for the destination.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=67f05d46-993f-4df0-bf41-381c261854dd)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-shortcuts?ppid=67f05d46-993f-4df0-bf41-381c261854dd)
 
 <!-- https://walletfeed.app/guides/apple-card-spending-by-category/ -->
 # See Apple Card spending by category
@@ -7337,7 +7337,7 @@ Wallet gives WalletFeed the transactions of an account only from the start date 
 3. For your Apple Card, select a start date before that month.
 4. Open WalletFeed again.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-spending-by-category)
 
 <!-- https://walletfeed.app/guides/apple-card-spending-widget/ -->
 # Add an Apple Card spending widget
@@ -7520,7 +7520,7 @@ The widget shows the totals of the sample transactions because **Sample Data** i
 2. Tap **Settings** (the gear button) at the top of the screen.
 3. In the **Data** section, set **Sample Data** to off. WalletFeed then clears the sample totals and calculates your totals from Wallet.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-spending-widget)
 
 <!-- https://walletfeed.app/guides/apple-card-taxes/ -->
 # Get your Apple Card totals and transactions for your taxes
@@ -7666,7 +7666,7 @@ Your plan does not include the files. The totals on the screen and **Export CSV*
 
 For the plans, refer to [Plans that include the files](/docs/tax-pack/#plans-that-include-the-files).
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-taxes)
 
 <!-- https://walletfeed.app/guides/apple-card-to-actual-budget/ -->
 # Import Apple Card transactions into Actual Budget
@@ -7992,7 +7992,7 @@ WalletFeed does not have access to the folder of the destination.
 3. Tap **Change Folder**.
 4. Select the folder again.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-actual-budget?ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
 
 <!-- https://walletfeed.app/guides/apple-card-to-airtable/ -->
 # Send Apple Card transactions to Airtable
@@ -8411,7 +8411,7 @@ The cause can be a filter or the start date in **Initial History**.
 4. To send previous transactions, tap **Send History**.
 5. Select a period.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-airtable?ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
 
 <!-- https://walletfeed.app/guides/apple-card-to-aws/ -->
 # Send Apple Card transactions to AWS
@@ -8914,7 +8914,7 @@ WalletFeed sends changes while it is open, or when iOS starts it in the backgrou
    For Amazon S3, WalletFeed writes the test file in the prefix, for example `walletfeed/walletfeed-test.csv`, and keeps the file. For DynamoDB, WalletFeed writes an item with the `id` `00000000-0000-0000-0000-000000000000`.
 6. For Amazon S3 or DynamoDB, delete the test file or the test item in AWS.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=ba5ed91c-0505-496b-a1b7-c85aae799fbf)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-aws?ppid=ba5ed91c-0505-496b-a1b7-c85aae799fbf)
 
 <!-- https://walletfeed.app/guides/apple-card-to-banksync/ -->
 # Send Apple Card transactions to BankSync
@@ -9250,7 +9250,7 @@ A BankSync transactions table has 24 columns, and WalletFeed puts data in 12 of 
 
 The **Sign In with BankSync** button uses WalletFeed's referral URL. If you then buy a BankSync plan, WalletFeed can earn a commission.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=e1594366-16b9-4c51-a99b-5d162e76c192)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-banksync?ppid=e1594366-16b9-4c51-a99b-5d162e76c192)
 
 <!-- https://walletfeed.app/guides/apple-card-to-budgetbakers/ -->
 # Send Apple Card transactions to Wallet by BudgetBakers
@@ -9606,7 +9606,7 @@ BudgetBakers accepts 300 requests in each hour. Requests from your other apps th
 
    Result: WalletFeed sends the transactions again. **Send History** waits for the time that BudgetBakers gives. WalletFeed does not add a transaction two times.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=f0a21ce4-53b0-49fb-8dc5-54447e4036ba)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-budgetbakers?ppid=f0a21ce4-53b0-49fb-8dc5-54447e4036ba)
 
 <!-- https://walletfeed.app/guides/apple-card-to-chatgpt/ -->
 # Connect your Apple Card to ChatGPT with a Google Sheet
@@ -9841,7 +9841,7 @@ Yes, when WalletFeed updates the spreadsheet. When WalletFeed is not open, iOS d
 
 > **Note:** ChatGPT is a trademark of its owner. WalletFeed has no affiliation with OpenAI, and OpenAI does not endorse WalletFeed.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-chatgpt?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
 
 <!-- https://walletfeed.app/guides/apple-card-to-claude/ -->
 # How to ask Claude about your Apple Card transactions
@@ -10024,7 +10024,7 @@ Yes, when WalletFeed updates the spreadsheet. When WalletFeed is not open, iOS d
 
 > **Note:** Claude is a trademark of its owner. WalletFeed has no affiliation with Anthropic, and Anthropic does not endorse WalletFeed.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-claude?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
 
 <!-- https://walletfeed.app/guides/apple-card-to-coda/ -->
 # Send Apple Card transactions to Coda
@@ -10446,7 +10446,7 @@ Superhuman Docs can keep the table of a deleted page in its list of tables.
 1. In WalletFeed, tap **Table**.
 2. Tap **WalletFeed Transactions**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-coda?ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
 
 <!-- https://walletfeed.app/guides/apple-card-to-csv/ -->
 # Save Apple Card transactions to a CSV file automatically
@@ -10700,7 +10700,7 @@ WalletFeed disables **Export** while it reads the transactions, or when the peri
 2. If the number is 0, tap **Range**.
 3. Select a different period, for example **All**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-csv?ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
 
 <!-- https://walletfeed.app/guides/apple-card-to-excel/ -->
 # Open Apple Card transactions in Excel
@@ -11002,7 +11002,7 @@ You do not have WalletFeed Pro at this time. WalletFeed keeps the destination, b
 1. In **Destinations**, tap **Upgrade**.
 2. Start the free trial, or get WalletFeed Pro.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8d5fb80a-a91f-407d-9f13-7f18aec9493d)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-excel?ppid=8d5fb80a-a91f-407d-9f13-7f18aec9493d)
 
 <!-- https://walletfeed.app/guides/apple-card-to-firefly-iii/ -->
 # Send Apple Card transactions to Firefly III
@@ -11294,7 +11294,7 @@ The server time is before the time on your iPhone. As a result, the transaction 
 
 1. Set `TZ` in the configuration of the server to your time zone.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=4ea0c1e7-a249-454f-8439-e027b8c86112)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-firefly-iii?ppid=4ea0c1e7-a249-454f-8439-e027b8c86112)
 
 <!-- https://walletfeed.app/guides/apple-card-to-gemini/ -->
 # How to ask Gemini about your Apple Card transactions
@@ -11471,7 +11471,7 @@ Yes, when WalletFeed updates the spreadsheet. When WalletFeed is not open, iOS d
 
 > **Note:** Gemini is a trademark of its owner. WalletFeed has no affiliation with Google, and Google does not endorse WalletFeed.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-gemini?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
 
 <!-- https://walletfeed.app/guides/apple-card-to-github/ -->
 # Send Apple Card transactions to GitHub
@@ -12307,7 +12307,7 @@ You do not have WalletFeed Pro at this time. WalletFeed keeps the destination bu
 2. If you got WalletFeed Pro before, tap **Restore Purchases**.
 3. To get WalletFeed Pro for the first time, select a plan.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=67f05d46-993f-4df0-bf41-381c261854dd)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-github?ppid=67f05d46-993f-4df0-bf41-381c261854dd)
 
 <!-- https://walletfeed.app/guides/apple-card-to-gnucash/ -->
 # Import Apple Card transactions into GnuCash
@@ -12569,7 +12569,7 @@ You do not have WalletFeed Pro at this time. WalletFeed keeps the destination, b
 2. Select a plan.
 3. Tap **Start Free Trial**, **Subscribe** or **Buy Lifetime**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-gnucash?ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
 
 <!-- https://walletfeed.app/guides/apple-card-to-google-sheets/ -->
 # Send Apple Card transactions to Google Sheets
@@ -12862,7 +12862,7 @@ Your WalletFeed Pro subscription stopped. WalletFeed Pro is necessary for all de
 3. If your Apple Account has no WalletFeed Pro purchase, select a plan.
 4. Complete the purchase.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-google-sheets?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
 
 <!-- https://walletfeed.app/guides/apple-card-to-grok/ -->
 # How to ask Grok about your Apple Card transactions
@@ -13031,7 +13031,7 @@ Yes, when WalletFeed updates the spreadsheet. When WalletFeed is not open, iOS d
 
 > **Note:** Grok is a trademark of its owner. WalletFeed has no affiliation with SpaceXSI (formerly xAI), the company that makes Grok, and SpaceXSI does not endorse WalletFeed.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-grok?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
 
 <!-- https://walletfeed.app/guides/apple-card-to-linear/ -->
 # Send Apple Card transactions to Linear
@@ -13563,7 +13563,7 @@ An admin of your Linear workspace does not let members make API keys. Admins can
 
 2. After the admin changes **API key creation**, make the key (refer to [Step 1](#step-1-make-a-personal-api-key-in-linear)).
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=67f05d46-993f-4df0-bf41-381c261854dd)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-linear?ppid=67f05d46-993f-4df0-bf41-381c261854dd)
 
 <!-- https://walletfeed.app/guides/apple-card-to-lunch-money/ -->
 # Send Apple Card transactions to Lunch Money
@@ -13985,7 +13985,7 @@ Lunch Money accepts a maximum of 100 requests each minute.
 
    Result: WalletFeed tries again at the time that it shows, or when it starts to send changes again.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=f6c41ea8-4e73-43a2-a80e-11e7cd43261f)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-lunch-money?ppid=f6c41ea8-4e73-43a2-a80e-11e7cd43261f)
 
 <!-- https://walletfeed.app/guides/apple-card-to-make/ -->
 # Send Apple Card transactions to Make
@@ -14400,7 +14400,7 @@ The scenario is not active. Make keeps the transactions in the queue of the webh
 2. Set **Background Sync** to on.
 3. After your iPhone starts again, type its passcode one time.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=ba5ed91c-0505-496b-a1b7-c85aae799fbf)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-make?ppid=ba5ed91c-0505-496b-a1b7-c85aae799fbf)
 
 <!-- https://walletfeed.app/guides/apple-card-to-notion/ -->
 # Send Apple Card transactions to Notion
@@ -14892,7 +14892,7 @@ The connection cannot find the database. For example, a person disconnected the 
 3. Tap the Notion destination.
 4. Tap **Send Test**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-notion?ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
 
 <!-- https://walletfeed.app/guides/apple-card-to-numbers/ -->
 # Open Apple Card transactions in Numbers
@@ -15120,7 +15120,7 @@ WalletFeed disables **Export** while it reads the transactions, or when the peri
 1. Look at **Transactions**.
 2. If **Transactions** shows 0, select a different period in **Range**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8d5fb80a-a91f-407d-9f13-7f18aec9493d)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-numbers?ppid=8d5fb80a-a91f-407d-9f13-7f18aec9493d)
 
 <!-- https://walletfeed.app/guides/apple-card-to-ofx/ -->
 # Save Apple Card transactions as OFX files
@@ -15350,7 +15350,7 @@ One file contains the transactions of all the Wallet accounts that WalletFeed re
 
 11. In your app, import the files of each destination into a different account.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-ofx?ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
 
 <!-- https://walletfeed.app/guides/apple-card-to-pocketsmith/ -->
 # Send Apple Card transactions to PocketSmith
@@ -15683,7 +15683,7 @@ A person deleted the PocketSmith account that the destination uses. If you tap *
 1. Remove the destination (refer to [Remove PocketSmith from WalletFeed](#remove-pocketsmith-from-walletfeed)).
 2. Add PocketSmith again (refer to [Step 1](#step-1-open-the-pocketsmith-form-in-walletfeed)).
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=ba2191bd-7c5b-4131-a08d-d47aa83f0235)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-pocketsmith?ppid=ba2191bd-7c5b-4131-a08d-d47aa83f0235)
 
 <!-- https://walletfeed.app/guides/apple-card-to-qif/ -->
 # Save Apple Card transactions as QIF files
@@ -15938,7 +15938,7 @@ You can tap **Add** only after you select a folder.
 1. Tap **Folder**.
 2. Select a folder.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-qif?ppid=e71aacbf-406a-4db0-9b80-1949059aa900)
 
 <!-- https://walletfeed.app/guides/apple-card-to-quickbooks/ -->
 # Send Apple Card transactions to QuickBooks Online
@@ -16347,7 +16347,7 @@ Your WalletFeed Pro subscription stopped. WalletFeed Pro is necessary for all de
 3. If your Apple Account has no WalletFeed Pro purchase, select a plan.
 4. Complete the purchase.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=437ce52f-bf40-4f32-a45f-3c50aaffd4e1)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-quickbooks?ppid=437ce52f-bf40-4f32-a45f-3c50aaffd4e1)
 
 <!-- https://walletfeed.app/guides/apple-card-to-quicken-for-windows/ -->
 # Import Apple Card transactions into Quicken for Windows
@@ -16704,7 +16704,7 @@ You do not have WalletFeed Pro at this time. WalletFeed keeps the destination bu
 2. If you got WalletFeed Pro before, tap **Restore Purchases**.
 3. To get WalletFeed Pro for the first time, select a plan.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=a4c0d64b-893c-46c5-96cd-3e864e293dde)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-quicken-for-windows?ppid=a4c0d64b-893c-46c5-96cd-3e864e293dde)
 
 <!-- https://walletfeed.app/guides/apple-card-to-quicken/ -->
 # Add Apple Card transactions to Quicken
@@ -17036,7 +17036,7 @@ You do not have WalletFeed Pro at this time. WalletFeed keeps the destination bu
 1. In **Destinations**, tap **Upgrade**.
 2. Get a plan, or tap **Restore Purchases**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=a4c0d64b-893c-46c5-96cd-3e864e293dde)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-quicken?ppid=a4c0d64b-893c-46c5-96cd-3e864e293dde)
 
 <!-- https://walletfeed.app/guides/apple-card-to-supabase/ -->
 # Send Apple Card transactions to Supabase
@@ -17532,7 +17532,7 @@ WalletFeed sends changes when it is open, or when iOS starts it in the backgroun
 6. Make sure that **Filter** is off, or that the filter includes the transactions.
 7. Tap **Send Test**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=67f05d46-993f-4df0-bf41-381c261854dd)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-supabase?ppid=67f05d46-993f-4df0-bf41-381c261854dd)
 
 <!-- https://walletfeed.app/guides/apple-card-to-sure/ -->
 # Send Apple Card transactions to Sure
@@ -17920,7 +17920,7 @@ Sure calculates the balance from the balance in **Balance on date:** and from th
 
    ![The Apple Card account in Sure, with the icon of two arrows in a circle highlighted.](https://walletfeed.app/guides/apple-card-to-sure/sure-refresh-account-balance.webp)
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=4ea0c1e7-a249-454f-8439-e027b8c86112)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-sure?ppid=4ea0c1e7-a249-454f-8439-e027b8c86112)
 
 <!-- https://walletfeed.app/guides/apple-card-to-tiller/ -->
 # Send Apple Card transactions to your Tiller spreadsheet
@@ -18102,7 +18102,7 @@ The two rows have the same text in **Transaction ID**. Delete one of the rows. T
 
 WalletFeed adds a charge only after it posts. Wallet shows the status of each charge.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-tiller)
 
 <!-- https://walletfeed.app/guides/apple-card-to-toshl/ -->
 # Send Apple Card transactions to Toshl Finance
@@ -18467,7 +18467,7 @@ If WalletFeed shows this message below **Replace Token**, do these steps:
 
 Toshl received more requests than it accepts while WalletFeed sent transactions. WalletFeed stops, and it continues when it sends transactions to Toshl again. No step is necessary.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=67f05d46-993f-4df0-bf41-381c261854dd)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-toshl?ppid=67f05d46-993f-4df0-bf41-381c261854dd)
 
 <!-- https://walletfeed.app/guides/apple-card-to-webhook/ -->
 # Send Apple Card transactions to a webhook
@@ -18940,7 +18940,7 @@ Something stops the transactions to the URL. For example, the destination is off
 
 To make sure that WalletFeed can send data to the URL, tap **Send Test** in the destination. If more than one switch is on, select an event in the menu. If the server accepts the test event, WalletFeed shows a green checkmark.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=ba5ed91c-0505-496b-a1b7-c85aae799fbf)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-webhook?ppid=ba5ed91c-0505-496b-a1b7-c85aae799fbf)
 
 <!-- https://walletfeed.app/guides/apple-card-to-xero/ -->
 # Send Apple Card transactions to Xero
@@ -19258,7 +19258,7 @@ Your WalletFeed Pro subscription stopped. WalletFeed Pro is necessary for all de
 3. If your Apple Account has no WalletFeed Pro purchase, select a plan.
 4. Complete the purchase.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-xero)
 
 <!-- https://walletfeed.app/guides/apple-card-to-ynab/ -->
 # Send Apple Card transactions to YNAB
@@ -19768,7 +19768,7 @@ An OFX file contains a transaction only after the transaction posts. YNAB gets t
 
 “We are not affiliated, associated, or in any way officially connected with YNAB or any of its subsidiaries or affiliates. The official YNAB website can be found at https://www.ynab.com.”
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=f45547ce-2832-4188-a970-701848be469e)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-ynab?ppid=f45547ce-2832-4188-a970-701848be469e)
 
 <!-- https://walletfeed.app/guides/apple-card-to-zapier/ -->
 # Send Apple Card transactions to Zapier
@@ -20171,7 +20171,7 @@ The Zap starts for each change to a transaction. WalletFeed can also send the sa
 1. In WalletFeed, open **Settings** › **Sync**.
 2. Set **Background Sync** to on.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=ba5ed91c-0505-496b-a1b7-c85aae799fbf)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-to-zapier?ppid=ba5ed91c-0505-496b-a1b7-c85aae799fbf)
 
 <!-- https://walletfeed.app/guides/apple-card-year-end-summary/ -->
 # Get an Apple Card year-end summary
@@ -20331,7 +20331,7 @@ Your plan does not include the files. The totals on the screen and **Export CSV*
 
 For the plans, refer to [Plans that include the files](/docs/tax-pack/#plans-that-include-the-files).
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-year-end-summary)
 
 <!-- https://walletfeed.app/guides/ask-ai-about-apple-card-spending/ -->
 # Ask ChatGPT, Claude, Gemini or Grok about your Apple Card spending
@@ -20500,7 +20500,7 @@ No. A chatbot can make mistakes. Do a check of important totals in the spreadshe
 
 > **Note:** ChatGPT, Claude, Gemini and Grok are trademarks of their owners. WalletFeed has no affiliation with these companies, and they do not endorse WalletFeed.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-ask-ai-about-apple-card-spending?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
 
 <!-- https://walletfeed.app/guides/export-apple-card-transactions/ -->
 # Download your Apple Card transactions and statements
@@ -20793,7 +20793,7 @@ You cannot tap **Export** while WalletFeed reads your transactions, or when the 
 
 In the **Merchant**, **Description**, **Original Description** and **Account** columns, WalletFeed puts an apostrophe (`'`) before text that starts with `=`, `+`, `-` or `@`. Thus, a spreadsheet does not use the text as a formula. WalletFeed does not put an apostrophe before an amount.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8d5fb80a-a91f-407d-9f13-7f18aec9493d)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-export-apple-card-transactions?ppid=8d5fb80a-a91f-407d-9f13-7f18aec9493d)
 
 <!-- https://walletfeed.app/guides/export-apple-cash-transactions/ -->
 # Make a CSV export file of your Apple Cash transactions
@@ -20992,7 +20992,7 @@ You cannot tap **Export** while WalletFeed reads your transactions, or when the 
 1. Make sure that **Transactions** shows a number.
 2. If the number is 0, select a different period in **Range**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-export-apple-cash-transactions)
 
 <!-- https://walletfeed.app/guides/export-apple-savings-transactions/ -->
 # Make an export file of your Savings transactions
@@ -21198,7 +21198,7 @@ You cannot tap **Export** while WalletFeed reads your transactions, or when the 
 1. Make sure that **Transactions** shows a number.
 2. If the number is 0, select a different period in **Range**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-export-apple-savings-transactions)
 
 <!-- https://walletfeed.app/guides/find-apple-card-subscriptions/ -->
 # Find and cancel subscriptions on your Apple Card
@@ -21474,7 +21474,7 @@ WalletFeed sends a notification only when a charge becomes a recurring charge, o
 2. Tap **Settings** (the gear button) at the top of the screen.
 3. Make sure that **Recurring Charge Alerts** is on.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=e2dfb3c7-2ff2-4218-8c3e-8eef373a1cfb)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-find-apple-card-subscriptions?ppid=e2dfb3c7-2ff2-4218-8c3e-8eef373a1cfb)
 
 <!-- https://walletfeed.app/guides/google-sheets-budget-template/ -->
 # Apple Card budget template for Google Sheets
@@ -21579,7 +21579,7 @@ When you copied the tab, your WalletFeed spreadsheet had no tab with the name **
 4. Give the tab with your transactions the name **Transactions** again.
 5. Do the steps in [Step 2](#step-2-copy-the-tabs-to-your-walletfeed-spreadsheet) again.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-google-sheets-budget-template?ppid=8cf35fa5-e377-4e63-a21f-63da47703d25)
 
 <!-- https://walletfeed.app/guides/ -->
 # Guides
@@ -21723,7 +21723,7 @@ WalletFeed found no **WalletFeed Transactions** database on the pages that it ca
 
 In a web browser, open the [WalletFeed budget template](https://upbeat-judo-c67.notion.site/WalletFeed-Budget-Template-4155382d8124819d92f4f6b263c4f4a3). To add the page to your workspace from the browser, click the Duplicate icon (two squares) at the top right of the page. Then, in step 9 of [Step 1](#step-1-connect-walletfeed-to-notion-and-get-the-template), select **Select pages to share with WalletFeed**, tap **Select pages**, and select **WalletFeed Budget Template**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-notion-budget-template?ppid=96d10c9e-6e68-4ca4-bf10-b456dd93fc95)
 
 <!-- https://walletfeed.app/guides/search-apple-card-transactions/ -->
 # Search Apple Card transactions
@@ -21867,4 +21867,4 @@ Search finds only the transactions of the [Wallet accounts](/docs/wallet-account
 4. Open WalletFeed.
 5. Do the search again.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-search-apple-card-transactions)

@@ -75,4 +75,4 @@ Plaid's developer documents list only Apple Card as an institution. The [table o
 
 Update your iPhone to iOS 17.4 or newer, update the app, and search for Apple Card again in the iPhone app. A participant in Apple Card Family can't connect. If the app still can't find Apple Card, see the app's help pages.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8&ppid=67f05d46-993f-4df0-bf41-381c261854dd)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-plaid?ppid=67f05d46-993f-4df0-bf41-381c261854dd)

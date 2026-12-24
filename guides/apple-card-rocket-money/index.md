@@ -103,4 +103,4 @@ WalletFeed is a different app for iPhone. It reads your Apple Card, Apple Cash a
 
 WalletFeed is available only in the US, for an iPhone with iOS 26 or a newer version. WalletFeed has no account, and no WalletFeed server keeps your transactions.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-apple-card-rocket-money)

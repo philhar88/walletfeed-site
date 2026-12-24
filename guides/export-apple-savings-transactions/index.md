@@ -201,4 +201,4 @@ You cannot tap **Export** while WalletFeed reads your transactions, or when the 
 1. Make sure that **Transactions** shows a number.
 2. If the number is 0, select a different period in **Range**.
 
-[Download WalletFeed on the App Store](https://apps.apple.com/app/apple-store/id6827429675?pt=125538749&ct=site&mt=8)
+[Download WalletFeed on the App Store](https://walletfeed.app/go/guide-export-apple-savings-transactions)
