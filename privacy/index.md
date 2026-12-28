@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last updated December 5, 2026
+Last updated December 28, 2026
 
 WalletFeed needs no account, and no WalletFeed server keeps your transactions or keys. It reads your transactions from Wallet on your iPhone, holds them in memory only while it uses them, and doesn't keep a copy.
 
@@ -45,7 +45,7 @@ WalletFeed sends transactions only where you tell it to:
 - Xero uses Sign In with Xero, because Xero has no key to paste. The sign-in stays in the Keychain on this iPhone, and removing a Xero destination disconnects its organization from WalletFeed.
 - For services whose sign-in needs it, WalletFeed's sign-in service completes the sign-in and keeps nothing. The sign-in stays in the Keychain on this iPhone.
 - GitHub receives one file for each month, committed to the private repository you choose with your sign-in or token, and committed again as the month's transactions change unless Send is Monthly. Git keeps every version, so a file you delete stays in the repository's history. A month's pull request or issue shows its count and total, and the issue shows the file too. GitHub can email them to people who watch the repository.
-- Webhooks, Zapier and Make receive each change at the address you paste. Webhook requests are signed with a secret made on your iPhone, which you share with your server.
+- Webhooks, Grok Bot, Zapier and Make receive changes directly from your iPhone at the address you paste. Grok Bot batches each sync run into one webhook request. Webhook requests are signed with a secret made on your iPhone, which you share with your server.
 - When you export a CSV, the file goes only where you send it from the share sheet.
 - A Tax Pack's files are made on your iPhone and go only where you send them from the share sheet.
 - If you use WalletFeed's actions in Shortcuts, your shortcut receives the transactions, files and balances they return.
@@ -57,7 +57,9 @@ Once data reaches a destination, that service's own terms and privacy policy app
 
 ## Apple Intelligence and Siri
 
-When Apple Intelligence is available, WalletFeed uses Apple's on-device model to write your monthly summary, a summary of each request on Spending, an account's trend and your Monthly Recap, interpret searches and requests, name recurring charges and turn a rule you describe into a filter. It all runs on your iPhone, and nothing is sent to a server.
+When Apple Intelligence is available, WalletFeed uses Apple's on-device model to write your monthly summary, a summary of each request on Spending, an account's trend and your Monthly Recap, interpret searches and requests, name recurring charges and turn a rule you describe into a filter. WalletFeed's built-in Apple Intelligence features run on your iPhone and send nothing to a server.
+
+If you choose to connect a third-party cloud AI destination, such as Grok Bot, WalletFeed asks for your explicit consent first. It then sends the transaction data you selected directly from your iPhone to the webhook URL you configure. No WalletFeed server receives or keeps that data, and nothing goes to Grok Bot unless you agree.
 
 WalletFeed calculates every chart, total and list itself. The model writes the summaries in its own words from figures WalletFeed works out, such as your totals, the change from last month, categories, merchants and largest purchases, and for a request, the words you typed. It can get a figure wrong, so rely on the page's figures. To read a search, request or rule, the model gets only the words you type or say, and to name recurring charges, only their merchant names. Examples you tap on Spending are read by WalletFeed without the model. Nothing the model writes is saved, except the filter a rule creates.
 
